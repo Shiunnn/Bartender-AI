@@ -1,0 +1,3 @@
+# Phase 0: no dependencies installed or version compatibility claimed.
+# Phase 1 will select and pin FastAPI, Pydantic and required runtime/test dependencies
+# after confirming the Python runtime and the school API contract.

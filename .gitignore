@@ -1,0 +1,46 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+.aws/
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+*.egg-info/
+build/
+dist/
+# JS / browser test output
+node_modules/
+playwright-report/
+test-results/
+.cache/
+# Models and local generation evidence; publish only reviewed copies
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+models/
+outputs/**
+!outputs/.gitkeep
+docs/evidence_private/
+*.log
+# Local tools / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.superpowers/

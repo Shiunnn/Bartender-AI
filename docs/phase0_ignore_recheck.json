@@ -1,0 +1,675 @@
+{
+  "source": "Codex git check-ignore --no-index for exit status; -v separately for matched rule evidence",
+  "note": "One representative sample per rule, including both exceptions; not exhaustive filenames",
+  "total": 41,
+  "passed": 41,
+  "failed": 0,
+  "blocked": 0,
+  "checks": [
+    {
+      "pattern": ".env",
+      "sample": ".env",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:2:.env\t.env"
+    },
+    {
+      "pattern": ".env.*",
+      "sample": ".env.probe",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:3:.env.*\t.env.probe"
+    },
+    {
+      "pattern": "!.env.example",
+      "sample": ".env.example",
+      "expected_ignored": false,
+      "status": "passed",
+      "exit_code": 1,
+      "detail": ".gitignore:4:!.env.example\t.env.example"
+    },
+    {
+      "pattern": "*.pem",
+      "sample": "probe.pem",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:5:*.pem\tprobe.pem"
+    },
+    {
+      "pattern": "*.key",
+      "sample": "probe.key",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:6:*.key\tprobe.key"
+    },
+    {
+      "pattern": "*.p12",
+      "sample": "probe.p12",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:7:*.p12\tprobe.p12"
+    },
+    {
+      "pattern": "*.pfx",
+      "sample": "probe.pfx",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:8:*.pfx\tprobe.pfx"
+    },
+    {
+      "pattern": "credentials*.json",
+      "sample": "credentialsprobe.json",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:9:credentials*.json\tcredentialsprobe.json"
+    },
+    {
+      "pattern": "secrets*.json",
+      "sample": "secretsprobe.json",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:10:secrets*.json\tsecretsprobe.json"
+    },
+    {
+      "pattern": ".aws/",
+      "sample": ".aws/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:11:.aws/\t.aws/probe.txt"
+    },
+    {
+      "pattern": ".venv/",
+      "sample": ".venv/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:13:.venv/\t.venv/probe.txt"
+    },
+    {
+      "pattern": "venv/",
+      "sample": "venv/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:14:venv/\tvenv/probe.txt"
+    },
+    {
+      "pattern": "env/",
+      "sample": "env/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:15:env/\tenv/probe.txt"
+    },
+    {
+      "pattern": "__pycache__/",
+      "sample": "__pycache__/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:16:__pycache__/\t__pycache__/probe.txt"
+    },
+    {
+      "pattern": "*.py[cod]",
+      "sample": "probe.pyc",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:17:*.py[cod]\tprobe.pyc"
+    },
+    {
+      "pattern": ".pytest_cache/",
+      "sample": ".pytest_cache/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:18:.pytest_cache/\t.pytest_cache/probe.txt"
+    },
+    {
+      "pattern": ".mypy_cache/",
+      "sample": ".mypy_cache/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:19:.mypy_cache/\t.mypy_cache/probe.txt"
+    },
+    {
+      "pattern": ".ruff_cache/",
+      "sample": ".ruff_cache/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:20:.ruff_cache/\t.ruff_cache/probe.txt"
+    },
+    {
+      "pattern": ".coverage*",
+      "sample": ".coverageprobe",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:21:.coverage*\t.coverageprobe"
+    },
+    {
+      "pattern": "htmlcov/",
+      "sample": "htmlcov/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:22:htmlcov/\thtmlcov/probe.txt"
+    },
+    {
+      "pattern": "*.egg-info/",
+      "sample": "probe.egg-info/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:23:*.egg-info/\tprobe.egg-info/probe.txt"
+    },
+    {
+      "pattern": "build/",
+      "sample": "build/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:24:build/\tbuild/probe.txt"
+    },
+    {
+      "pattern": "dist/",
+      "sample": "dist/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:25:dist/\tdist/probe.txt"
+    },
+    {
+      "pattern": "node_modules/",
+      "sample": "node_modules/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:27:node_modules/\tnode_modules/probe.txt"
+    },
+    {
+      "pattern": "playwright-report/",
+      "sample": "playwright-report/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:28:playwright-report/\tplaywright-report/probe.txt"
+    },
+    {
+      "pattern": "test-results/",
+      "sample": "test-results/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:29:test-results/\ttest-results/probe.txt"
+    },
+    {
+      "pattern": ".cache/",
+      "sample": ".cache/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:30:.cache/\t.cache/probe.txt"
+    },
+    {
+      "pattern": "*.safetensors",
+      "sample": "probe.safetensors",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:32:*.safetensors\tprobe.safetensors"
+    },
+    {
+      "pattern": "*.ckpt",
+      "sample": "probe.ckpt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:33:*.ckpt\tprobe.ckpt"
+    },
+    {
+      "pattern": "*.pt",
+      "sample": "probe.pt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:34:*.pt\tprobe.pt"
+    },
+    {
+      "pattern": "*.pth",
+      "sample": "probe.pth",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:35:*.pth\tprobe.pth"
+    },
+    {
+      "pattern": "models/",
+      "sample": "models/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:36:models/\tmodels/probe.txt"
+    },
+    {
+      "pattern": "outputs/**",
+      "sample": "outputs/probe.json",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:37:outputs/**\toutputs/probe.json"
+    },
+    {
+      "pattern": "!outputs/.gitkeep",
+      "sample": "outputs/.gitkeep",
+      "expected_ignored": false,
+      "status": "passed",
+      "exit_code": 1,
+      "detail": ".gitignore:38:!outputs/.gitkeep\toutputs/.gitkeep"
+    },
+    {
+      "pattern": "docs/evidence_private/",
+      "sample": "docs/evidence_private/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:39:docs/evidence_private/\tdocs/evidence_private/probe.txt"
+    },
+    {
+      "pattern": "*.log",
+      "sample": "probe.log",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:40:*.log\tprobe.log"
+    },
+    {
+      "pattern": ".idea/",
+      "sample": ".idea/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:42:.idea/\t.idea/probe.txt"
+    },
+    {
+      "pattern": ".vscode/",
+      "sample": ".vscode/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:43:.vscode/\t.vscode/probe.txt"
+    },
+    {
+      "pattern": ".DS_Store",
+      "sample": ".DS_Store",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:44:.DS_Store\t.DS_Store"
+    },
+    {
+      "pattern": "Thumbs.db",
+      "sample": "Thumbs.db",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:45:Thumbs.db\tThumbs.db"
+    },
+    {
+      "pattern": ".superpowers/",
+      "sample": ".superpowers/probe.txt",
+      "expected_ignored": true,
+      "status": "passed",
+      "exit_code": 0,
+      "detail": ".gitignore:46:.superpowers/\t.superpowers/probe.txt"
+    }
+  ],
+  "previous_result": {
+    "note": "Repository absent; all Git matching checks blocked. One representative sample per non-comment rule; not exhaustive filename coverage.",
+    "total": 41,
+    "passed": 0,
+    "failed": 0,
+    "blocked": 41,
+    "checks": [
+      {
+        "pattern": ".env",
+        "sample": ".env",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": ".env.*",
+        "sample": ".env.probe",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "!.env.example",
+        "sample": ".env.example",
+        "expected_ignored": false,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "*.pem",
+        "sample": "probe.pem",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "*.key",
+        "sample": "probe.key",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "*.p12",
+        "sample": "probe.p12",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "*.pfx",
+        "sample": "probe.pfx",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "credentials*.json",
+        "sample": "credentialsprobe.json",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "secrets*.json",
+        "sample": "secretsprobe.json",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": ".aws/",
+        "sample": ".aws/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": ".venv/",
+        "sample": ".venv/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "venv/",
+        "sample": "venv/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "env/",
+        "sample": "env/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "__pycache__/",
+        "sample": "__pycache__/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "*.py[cod]",
+        "sample": "probe.pyc",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": ".pytest_cache/",
+        "sample": ".pytest_cache/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": ".mypy_cache/",
+        "sample": ".mypy_cache/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": ".ruff_cache/",
+        "sample": ".ruff_cache/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": ".coverage*",
+        "sample": ".coverageprobe",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "htmlcov/",
+        "sample": "htmlcov/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "*.egg-info/",
+        "sample": "probe.egg-info/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "build/",
+        "sample": "build/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "dist/",
+        "sample": "dist/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "node_modules/",
+        "sample": "node_modules/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "playwright-report/",
+        "sample": "playwright-report/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "test-results/",
+        "sample": "test-results/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": ".cache/",
+        "sample": ".cache/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "*.safetensors",
+        "sample": "probe.safetensors",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "*.ckpt",
+        "sample": "probe.ckpt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "*.pt",
+        "sample": "probe.pt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "*.pth",
+        "sample": "probe.pth",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "models/",
+        "sample": "models/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "outputs/**",
+        "sample": "outputs/probe.json",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "!outputs/.gitkeep",
+        "sample": "outputs/.gitkeep",
+        "expected_ignored": false,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "docs/evidence_private/",
+        "sample": "docs/evidence_private/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "*.log",
+        "sample": "probe.log",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": ".idea/",
+        "sample": ".idea/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": ".vscode/",
+        "sample": ".vscode/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": ".DS_Store",
+        "sample": ".DS_Store",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": "Thumbs.db",
+        "sample": "Thumbs.db",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      },
+      {
+        "pattern": ".superpowers/",
+        "sample": ".superpowers/probe.txt",
+        "expected_ignored": true,
+        "status": "blocked",
+        "exit_code": 128,
+        "detail": "fatal: not a git repository (or any of the parent directories): .git"
+      }
+    ]
+  }
+}

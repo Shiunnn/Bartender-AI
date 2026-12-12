@@ -1,0 +1,800 @@
+{
+  "phase": "Phase 0",
+  "status": "Passed / Completed",
+  "recorded_date": "2026-12-13 Asia/Taipei",
+  "source": "User-provided external Windows PowerShell test summary in this conversation; not a Codex Python execution",
+  "workspace": "C:\\Users\\User\\Desktop\\Bartender AI",
+  "python": "3.11.9",
+  "command": "& .\\.venv\\Scripts\\python.exe scripts\\verify_phase0.py",
+  "total": 73,
+  "passed": 73,
+  "failed": 0,
+  "blocked": 0,
+  "exit_code": 0,
+  "note": "Only supplied summary is recorded; full per-check output and execution timestamp were not supplied. Do not add separate verification scopes.",
+  "deferred": [
+    "Playwright",
+    "GPU model inference"
+  ],
+  "previous_result": {
+    "date": "2026-12-13 Asia/Taipei",
+    "source": "Codex attempted project .venv; no system Python fallback",
+    "command": ".\\.venv\\Scripts\\python.exe scripts/verify_phase0.py",
+    "execution_status": "blocked",
+    "exit_code": 101,
+    "detail": "Unable to create process using WindowsApps base Python in Codex sandbox",
+    "total": 73,
+    "passed": 0,
+    "failed": 0,
+    "blocked": 73,
+    "deferred": 0,
+    "note": "Original tool did not start; 73 assertions not executed by that tool in this attempt.",
+    "external_user_verified": {
+      "pip": "24.0",
+      "python": "3.11.9",
+      "venv_python": "3.11.9",
+      "source": "User report from normal Windows PowerShell; not independently executed by Codex"
+    },
+    "independent_powershell_recheck": {
+      "source": "Codex PowerShell independent recheck of the same 73 assertions; NOT output from verify_phase0.py",
+      "total": 73,
+      "passed": 73,
+      "failed": 0,
+      "blocked": 0,
+      "deferred": 0,
+      "checks": [
+        {
+          "check": "directory:app/api",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:app/services",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:app/schemas",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:app/utils",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:frontend/css",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:frontend/js",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:frontend/assets",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:data",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:prompts",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:workflows",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:scripts",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:outputs",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:tests",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:docs/screenshots",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:docs/prompt_experiments",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:AGENTS.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:AGENTS.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:README.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:README.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:requirements.txt",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:requirements.txt",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:.env.example",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:.env.example",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:.gitignore",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:.gitignore",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/PROJECT_SPEC.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/PROJECT_SPEC.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/ARCHITECTURE.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/ARCHITECTURE.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/DESIGN_GUIDELINES.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/DESIGN_GUIDELINES.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/DEVELOPMENT_LOG.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/DEVELOPMENT_LOG.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/AI_USAGE_LOG.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/AI_USAGE_LOG.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/TEST_REPORT.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/TEST_REPORT.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/PROGRESS.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/PROGRESS.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/ENVIRONMENT.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/ENVIRONMENT.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/SKILLS_AUDIT.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/SKILLS_AUDIT.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/EVIDENCE_GUIDE.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/EVIDENCE_GUIDE.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/PHASE0_PLAN.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/PHASE0_PLAN.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/commands.txt",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/commands.txt",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "blank external configuration",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "no future application implementation",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:FastAPI",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:Vanilla JavaScript",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:Pydantic",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:JSON",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:iAI",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:GPT",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:ComfyUI",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:SDXL",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:Playwright",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:RTX 4060",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "git repository at workspace root",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "ignored:.env",
+          "status": "passed",
+          "detail": "git check-ignore exit 0"
+        },
+        {
+          "check": "ignored:.env.production",
+          "status": "passed",
+          "detail": "git check-ignore exit 0"
+        },
+        {
+          "check": "ignored:.venv/x",
+          "status": "passed",
+          "detail": "git check-ignore exit 0"
+        },
+        {
+          "check": "ignored:node_modules/x",
+          "status": "passed",
+          "detail": "git check-ignore exit 0"
+        },
+        {
+          "check": "ignored:outputs/private.json",
+          "status": "passed",
+          "detail": "git check-ignore exit 0"
+        },
+        {
+          "check": "ignored:model.safetensors",
+          "status": "passed",
+          "detail": "git check-ignore exit 0"
+        },
+        {
+          "check": "ignored:docs/evidence_private/secret.txt",
+          "status": "passed",
+          "detail": "git check-ignore exit 0"
+        },
+        {
+          "check": "ignored:private.key",
+          "status": "passed",
+          "detail": "git check-ignore exit 0"
+        },
+        {
+          "check": "trackable:.env.example",
+          "status": "passed",
+          "detail": "git check-ignore exit 1"
+        },
+        {
+          "check": "trackable:docs/PROJECT_SPEC.md",
+          "status": "passed",
+          "detail": "git check-ignore exit 1"
+        },
+        {
+          "check": "trackable:outputs/.gitkeep",
+          "status": "passed",
+          "detail": "git check-ignore exit 1"
+        }
+      ]
+    },
+    "previous_result": {
+      "checks": [
+        {
+          "check": "directory:app/api",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:app/services",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:app/schemas",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:app/utils",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:frontend/css",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:frontend/js",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:frontend/assets",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:data",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:prompts",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:workflows",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:scripts",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:outputs",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:tests",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:docs/screenshots",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "directory:docs/prompt_experiments",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:AGENTS.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:AGENTS.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:README.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:README.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:requirements.txt",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:requirements.txt",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:.env.example",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:.env.example",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:.gitignore",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:.gitignore",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/PROJECT_SPEC.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/PROJECT_SPEC.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/ARCHITECTURE.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/ARCHITECTURE.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/DESIGN_GUIDELINES.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/DESIGN_GUIDELINES.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/DEVELOPMENT_LOG.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/DEVELOPMENT_LOG.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/AI_USAGE_LOG.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/AI_USAGE_LOG.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/TEST_REPORT.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/TEST_REPORT.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/PROGRESS.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/PROGRESS.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/ENVIRONMENT.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/ENVIRONMENT.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/SKILLS_AUDIT.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/SKILLS_AUDIT.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/EVIDENCE_GUIDE.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/EVIDENCE_GUIDE.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/PHASE0_PLAN.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/PHASE0_PLAN.md",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "file:docs/commands.txt",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "utf8:docs/commands.txt",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "blank external configuration",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "no future application implementation",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:FastAPI",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:Vanilla JavaScript",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:Pydantic",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:JSON",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:iAI",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:GPT",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:ComfyUI",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:SDXL",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:Playwright",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "spec technology:RTX 4060",
+          "status": "passed",
+          "detail": ""
+        },
+        {
+          "check": "git repository at workspace root",
+          "status": "blocked",
+          "detail": "fatal: not a git repository (or any of the parent directories): .git"
+        },
+        {
+          "check": "ignored:.env",
+          "status": "blocked",
+          "detail": "fatal: not a git repository (or any of the parent directories): .git"
+        },
+        {
+          "check": "ignored:.env.production",
+          "status": "blocked",
+          "detail": "fatal: not a git repository (or any of the parent directories): .git"
+        },
+        {
+          "check": "ignored:.venv/x",
+          "status": "blocked",
+          "detail": "fatal: not a git repository (or any of the parent directories): .git"
+        },
+        {
+          "check": "ignored:node_modules/x",
+          "status": "blocked",
+          "detail": "fatal: not a git repository (or any of the parent directories): .git"
+        },
+        {
+          "check": "ignored:outputs/private.json",
+          "status": "blocked",
+          "detail": "fatal: not a git repository (or any of the parent directories): .git"
+        },
+        {
+          "check": "ignored:model.safetensors",
+          "status": "blocked",
+          "detail": "fatal: not a git repository (or any of the parent directories): .git"
+        },
+        {
+          "check": "ignored:docs/evidence_private/secret.txt",
+          "status": "blocked",
+          "detail": "fatal: not a git repository (or any of the parent directories): .git"
+        },
+        {
+          "check": "ignored:private.key",
+          "status": "blocked",
+          "detail": "fatal: not a git repository (or any of the parent directories): .git"
+        },
+        {
+          "check": "trackable:.env.example",
+          "status": "blocked",
+          "detail": "fatal: not a git repository (or any of the parent directories): .git"
+        },
+        {
+          "check": "trackable:docs/PROJECT_SPEC.md",
+          "status": "blocked",
+          "detail": "fatal: not a git repository (or any of the parent directories): .git"
+        },
+        {
+          "check": "trackable:outputs/.gitkeep",
+          "status": "blocked",
+          "detail": "fatal: not a git repository (or any of the parent directories): .git"
+        }
+      ],
+      "total": 73,
+      "passed": 61,
+      "failed": 0,
+      "blocked": 12
+    }
+  },
+  "local_version_save": {
+    "status": "blocked",
+    "branch": "phase-0",
+    "message": "chore: complete Phase 0 project initialization",
+    "git_add_exit_code": 128,
+    "git_commit_exit_code": 128,
+    "reason": "Unable to create .git/index.lock: Permission denied",
+    "commit_hash": null,
+    "staging": "empty",
+    "working_tree": "untracked project files",
+    "candidate_review": "35 files; no prohibited content found in basic path/text review; staged-content review unavailable",
+    "acceptance_unchanged": true
+  }
+}
