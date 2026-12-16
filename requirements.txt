@@ -1,3 +1,7 @@
-# Phase 0: no dependencies installed or version compatibility claimed.
-# Phase 1 will select and pin FastAPI, Pydantic and required runtime/test dependencies
-# after confirming the Python runtime and the school API contract.
+# Phase 1 selected pins. Installation/test evidence is recorded separately.
+fastapi==0.115.12
+uvicorn==0.34.2
+pydantic==2.11.5
+python-dotenv==1.1.0
+httpx==0.28.1
+pytest==8.3.5

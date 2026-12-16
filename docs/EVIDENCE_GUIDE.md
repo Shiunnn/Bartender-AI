@@ -1,6 +1,6 @@
 # 真實證據與實驗管理
 
-目前沒有模型生成、瀏覽器操作或 ComfyUI 截圖。空目錄與範本不算成果。
+Phase 1 模型證據見 phase1_verification.json。Phase 2 實測保存在 outputs/phase2/時間戳/real.json。空目錄與範本不算成果。
 
 ## 存放規則
 

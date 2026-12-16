@@ -1,0 +1,174 @@
+{
+  "phase": 1,
+  "status": "passed",
+  "phase0_commit": "ba30df0",
+  "policy": "iAI general-purpose LLM; not restricted to OpenAI GPT",
+  "previous_version_external_tests": {
+    "applies_to": "code before this model-policy change",
+    "warning_detail": "not_supplied",
+    "warnings": 1,
+    "elapsed_seconds": 1.2,
+    "source": "User normal Windows PowerShell report",
+    "passed": 38
+  },
+  "installation": {
+    "status": "succeeded",
+    "actual_package_inventory": "not_supplied",
+    "source": "User normal Windows PowerShell report",
+    "pip_check": "No broken requirements found",
+    "reinstalled_this_turn": false
+  },
+  "real_models": {
+    "http_status": 200,
+    "requeried_this_turn": false,
+    "method": "GET",
+    "source": "User external execution, existing JSON read by Codex",
+    "evidence": "outputs/phase1/models_latest.json",
+    "recorded_at": "2026-12-13T01:55:41.13264+08:00",
+    "elapsed_seconds": 0.838,
+    "count": 12,
+    "ids": [
+      "Asr",
+      "Speaker",
+      "Embedding",
+      "Pic-large",
+      "Furen-reranker",
+      "Furen-coder",
+      "Furen-std",
+      "Furen-omni",
+      "Nkust",
+      "Pic-small",
+      "Furen-max",
+      "Furen-large"
+    ]
+  },
+  "modified_version_tests": {
+    "status": "passed",
+    "warnings": 1,
+    "source": "user PowerShell Python 3.11.9",
+    "passed": 54,
+    "elapsed_seconds": 1.27
+  },
+  "comparison": {
+    "candidates": [
+      "Furen-max",
+      "Furen-large",
+      "Furen-std"
+    ],
+    "selected_model": "Furen-std",
+    "status": "external_passed",
+    "experiment": "phase1-furen-recipe-v1",
+    "results": [
+      {
+        "id": "Furen-max",
+        "seconds": 18.434
+      },
+      {
+        "id": "Furen-large",
+        "seconds": 8.724
+      },
+      {
+        "id": "Furen-std",
+        "seconds": 3.303
+      }
+    ],
+    "reason": "External single trials all HTTP 200, valid JSON, schema and ingredient checks. User chose fastest observed model."
+  },
+  "runtime_health": {
+    "source": "local_fastapi_health",
+    "url": "http://127.0.0.1:8000/health",
+    "recorded_at": "2026-12-13T12:51:44.848301+08:00",
+    "school_api_called": false,
+    "http_status": 200,
+    "status": "passed",
+    "matches_expected_health": true
+  },
+  "phase1_commit": null,
+  "previous_result": {
+    "phase": 1,
+    "status": "pending_external_verification",
+    "phase0_commit": "ba30df0",
+    "unit_tests": {
+      "failed": 0,
+      "total": null,
+      "note": "No tests ran; not a passing suite",
+      "execution": "blocked_before_collection",
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest",
+      "passed": 0,
+      "exit_code": 101
+    },
+    "installation": "not_executed",
+    "real_api": {
+      "model_id": null,
+      "json": "not_executed",
+      "models": "not_executed",
+      "chat": "not_executed"
+    },
+    "static_checks": {
+      "git_diff_check_exit_code": 0,
+      "powershell_parser_errors": 0,
+      "env_venv_outputs_ignored": true,
+      "final_candidate_files": 24,
+      "sensitive_content_flags": 0
+    },
+    "phase1_commit": null,
+    "deferred": [
+      "Playwright",
+      "GPU model inference"
+    ],
+    "source": "Codex observed results; no user external Phase 1 evidence received"
+  },
+  "current_static_checks": {
+    "git_diff_check_exit_code": 0,
+    "candidate_files": 27,
+    "source": "Codex current file inspection and Git checks",
+    "python_execution": "not_attempted_due_known_restriction",
+    "sensitive_content_flags": 0
+  },
+  "local_evidence": [
+    {
+      "sha256": "212BBA1432B53DA294B2EB6BEA9E9A27E687B2253816DFE5D204C1BCD4A2FC45",
+      "path": ".\\outputs\\phase1\\20261212T175541132640Z_models.json"
+    },
+    {
+      "sha256": "577CF751D84163DF8A78E13FA141ED66644103D043E251AB8C4773920833052C",
+      "path": ".\\outputs\\phase1\\health_check.json"
+    },
+    {
+      "sha256": "212BBA1432B53DA294B2EB6BEA9E9A27E687B2253816DFE5D204C1BCD4A2FC45",
+      "path": ".\\outputs\\phase1\\models_latest.json"
+    },
+    {
+      "sha256": "FECEB4890367F0AA0AC1DF7DCB6CE0B33CEA946B01AB88796905A05C5CEC9D02",
+      "path": ".\\outputs\\phase1\\20261213T044649071651Z_model_comparison\\comparison.json"
+    },
+    {
+      "sha256": "C81D4F6F692D74C600D23B5305AD6D786CBB0E3F00620A08C5566F02ED617FED",
+      "path": ".\\outputs\\phase1\\20261213T044649071651Z_model_comparison\\comparison.md"
+    },
+    {
+      "sha256": "0434699FDDA1677830432201548638FF656055DB627392FC74A44D16E57CDE14",
+      "path": ".\\outputs\\phase1\\20261213T044649071651Z_model_comparison\\Furen-large_raw_text.txt"
+    },
+    {
+      "sha256": "9816D69312646018A7C9A6EC53780C805376002129D5497D38CFDD5E0B337E5D",
+      "path": ".\\outputs\\phase1\\20261213T044649071651Z_model_comparison\\Furen-large.json"
+    },
+    {
+      "sha256": "3FBB58822AF0B10A7943C38DE1657A7D2B160BC8A4ACF4C81E5C9A0C24A97403",
+      "path": ".\\outputs\\phase1\\20261213T044649071651Z_model_comparison\\Furen-max_raw_text.txt"
+    },
+    {
+      "sha256": "5544B1DDD13E5D2D1B7887D627408DC2821513D738AE61649EB6A03A62D044C5",
+      "path": ".\\outputs\\phase1\\20261213T044649071651Z_model_comparison\\Furen-max.json"
+    },
+    {
+      "sha256": "95C47770B8BC603561675F6BAD9EEFDB231A7623D0694C72A7354825D2421AD3",
+      "path": ".\\outputs\\phase1\\20261213T044649071651Z_model_comparison\\Furen-std_raw_text.txt"
+    },
+    {
+      "sha256": "7CFFFE0305F260A9DCC1C6FEF0ED5295D9D9C6B0BD4DF96304E3E7B730CCBE81",
+      "path": ".\\outputs\\phase1\\20261213T044649071651Z_model_comparison\\Furen-std.json"
+    }
+  ]
+}

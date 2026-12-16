@@ -124,3 +124,67 @@ git status --short
   Existing project files remain untracked; staging area empty.
 No Git configuration, branch or security setting modified. No remote or push.
 Phase 0 acceptance remains Passed / Completed; local version-save blocked.
+
+Phase 1 — 2026-12-13 Asia/Taipei
+Codex executed:
+  git log -1 --format='%h %s' -> ba30df0 chore: complete Phase 0 project initialization
+  git check-ignore .env .venv/Scripts/python.exe outputs/phase1/probe.json -> all ignored
+  .\.venv\Scripts\python.exe -m pytest -> process blocked, exit 101 (no tests ran)
+  PowerShell Parser on scripts/run_phase1.ps1 -> 0 syntax errors
+  git diff --check -> exit 0
+Not executed: dependency installation, real API models/chat/json, backend startup.
+No system Python fallback, key printed, environment rebuilt or Phase 1 commit.
+
+Manual continuation in normal Windows PowerShell, stop on any failure:
+  cd 'C:\Users\User\Desktop\Bartender AI'
+  & .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+  & .\.venv\Scripts\python.exe -m pip check
+  & .\.venv\Scripts\python.exe -m pip list --format=json
+  & .\.venv\Scripts\python.exe -m pytest
+  & .\.venv\Scripts\python.exe scripts\probe_iai.py --step models
+Return: pip check, actual package versions, pytest summary, sanitized models JSON.
+Do not send .env, API key or authorization headers.
+
+Only after confirming actual GPT ID, replace the placeholder; chat must succeed before json:
+  & .\.venv\Scripts\python.exe scripts\probe_iai.py --step chat --model 'CONFIRMED_GPT_ID'
+  & .\.venv\Scripts\python.exe scripts\probe_iai.py --step json --model 'CONFIRMED_GPT_ID'
+Return sanitized probe JSON; do not retry failed authentication/quota/network calls repeatedly.
+Model evidence and fixed prompts live under outputs/phase1, excluded from Git.
+For persistent external package and JUnit evidence, optional existing helper:
+  .\scripts\run_phase1.ps1 -Step setup
+  .\scripts\run_phase1.ps1 -Step tests
+If ps1 policy blocks it, use direct Python commands without changing system policy.
+
+After offline tests pass, start backend in another terminal:
+  & .\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --no-proxy-headers --no-access-log
+In a second terminal:
+  Invoke-RestMethod http://127.0.0.1:8000/health
+Expected health: status=ok, phase=1; no school API call.
+No Phase 1 commit until acceptance passes. Do not push or enter Phase 2.
+
+Current continuation — iAI general LLM authorization, 2026-12-13 Asia/Taipei
+User external evidence (prior code version): installation succeeded; pip check no broken requirements;
+pytest 38 passed, 1 warning, 1.20 seconds; GET /aihub/v1/models HTTP 200, 12 models, 0.838 seconds.
+Codex read existing outputs/phase1/models_latest.json only; no repeated request or Python launch.
+Supersedes older GPT-only instructions. Do not reinstall packages or repeat model discovery.
+
+Normal Windows PowerShell, project root:
+  cd 'C:\Users\User\Desktop\Bartender AI'
+  & .\.venv\Scripts\python.exe -m pytest -ra
+  if ($LASTEXITCODE -ne 0) { throw 'Tests failed; stop and return output.' }
+  & .\.venv\Scripts\python.exe scripts\compare_iai_models.py
+Return: new pytest summary/warning text; comparison.json and comparison.md.
+The tool uses existing models evidence and .env; three fixed candidates, one request each, no retries.
+Output paths are printed. Stop on API/network errors; do not repeat calls blindly.
+Optional same process-wide timeout for all candidates, before comparison:
+  $env:LLM_TIMEOUT_SECONDS = '120'
+No keys in commands. Do not send .env, headers or credentials.
+
+Runtime FastAPI acceptance in terminal A:
+  & .\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --no-proxy-headers --no-access-log
+Terminal B at same project root:
+  & .\.venv\Scripts\python.exe scripts\check_phase1_health.py
+Expected passed, HTTP 200, matches_expected_health true; no school API call.
+Return outputs/phase1/health_check.json. Stop uvicorn with Ctrl+C when done.
+Preserve real operation screenshots after checking for credentials/privacy.
+No Phase 2 and no GitHub upload.

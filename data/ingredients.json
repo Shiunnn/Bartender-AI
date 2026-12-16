@@ -1,0 +1,365 @@
+[
+  {
+    "aliases": [
+      "琴酒",
+      "Gin",
+      "杜松子酒",
+      "金酒"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "金巴利",
+      "Campari",
+      "Bitter Campari",
+      "金巴利苦酒"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "甜紅香艾酒",
+      "Sweet Red Vermouth",
+      "甜紅苦艾酒",
+      "sweet vermouth",
+      "甜香艾酒"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "乾香艾酒",
+      "Dry Vermouth",
+      "乾苦艾酒"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "干邑",
+      "Cognac",
+      "干邑白蘭地"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "橙皮酒",
+      "Triple Sec",
+      "三秒酒",
+      "triple-sec"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "檸檬汁",
+      "Lemon Juice",
+      "鮮榨檸檬汁",
+      "fresh lemon juice"
+    ],
+    "alcohol": false
+  },
+  {
+    "aliases": [
+      "純龍舌蘭酒",
+      "Tequila 100% Agave",
+      "100% agave tequila",
+      "100%龍舌蘭酒"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "萊姆汁",
+      "Lime Juice",
+      "青檸汁",
+      "fresh lime juice",
+      "萊姆原汁"
+    ],
+    "alcohol": false
+  },
+  {
+    "aliases": [
+      "檸檬伏特加",
+      "Vodka Citron",
+      "Citron vodka"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "君度橙酒",
+      "Cointreau",
+      "君度"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "蔓越莓汁",
+      "Cranberry Juice",
+      "蔓越莓果汁"
+    ],
+    "alcohol": false
+  },
+  {
+    "aliases": [
+      "蘇格蘭威士忌",
+      "Scotch Whisky",
+      "scotch"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "杜林標",
+      "Drambuie",
+      "杜林標蜂蜜酒"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "伏特加",
+      "Vodka",
+      "俄得克"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "咖啡利口酒",
+      "Coffee Liqueur",
+      "咖啡酒"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "白薄荷酒",
+      "White Crème de Menthe",
+      "white creme de menthe"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "白蘭姆酒",
+      "White Rum",
+      "白朗姆酒",
+      "白蘭姆"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "綠查特酒",
+      "Green Chartreuse",
+      "綠夏翠絲"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "露薩朵櫻桃酒",
+      "Maraschino Luxardo",
+      "luxardo maraschino"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "波本威士忌",
+      "Bourbon Whiskey",
+      "bourbon",
+      "波本"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "諾尼諾苦酒",
+      "Amaro Nonino"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "艾普羅",
+      "Aperol",
+      "阿佩羅"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "梅斯卡爾酒",
+      "Mezcal",
+      "梅茲卡爾"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "黃查特酒",
+      "Yellow Chartreuse",
+      "黃夏翠絲"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "棕可可酒",
+      "Brown Crème de Cacao",
+      "brown creme de cacao"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "鮮奶油",
+      "Fresh Cream",
+      "cream"
+    ],
+    "alcohol": false
+  },
+  {
+    "aliases": [
+      "白可可酒",
+      "White Crème de Cacao",
+      "white creme de cacao"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "綠薄荷酒",
+      "Green Crème de Menthe",
+      "green creme de menthe"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "覆盆莓酒",
+      "Raspberry Liqueur",
+      "覆盆子利口酒"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "鳳梨汁",
+      "Pineapple Juice",
+      "菠蘿汁",
+      "fresh pineapple juice"
+    ],
+    "alcohol": false
+  },
+  {
+    "aliases": [
+      "葡萄柚汁",
+      "Grapefruit Juice"
+    ],
+    "alcohol": false
+  },
+  {
+    "aliases": [
+      "柳橙汁",
+      "Orange Juice",
+      "橙汁",
+      "柳丁汁"
+    ],
+    "alcohol": false
+  },
+  {
+    "aliases": [
+      "普羅賽克氣泡酒",
+      "Prosecco",
+      "普羅賽克"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "白桃泥",
+      "White Peach Puree",
+      "白桃果泥"
+    ],
+    "alcohol": false
+  },
+  {
+    "aliases": [
+      "蘇打水",
+      "Soda Water",
+      "氣泡水",
+      "club soda",
+      "sparkling water"
+    ],
+    "alcohol": false
+  },
+  {
+    "aliases": [
+      "通寧水",
+      "Tonic Water",
+      "湯力水",
+      "tonic"
+    ],
+    "alcohol": false
+  },
+  {
+    "aliases": [
+      "糖漿",
+      "Simple Syrup",
+      "糖水",
+      "sugar syrup"
+    ],
+    "alcohol": false
+  },
+  {
+    "aliases": [
+      "龍舌蘭酒",
+      "Tequila"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "蘭姆酒",
+      "Rum",
+      "朗姆酒"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "威士忌",
+      "Whiskey",
+      "Whisky"
+    ],
+    "alcohol": true
+  },
+  {
+    "aliases": [
+      "蘋果汁",
+      "Apple Juice"
+    ],
+    "alcohol": false
+  },
+  {
+    "aliases": [
+      "無糖紅茶",
+      "Unsweetened Black Tea"
+    ],
+    "alcohol": false
+  },
+  {
+    "aliases": [
+      "椰子水",
+      "Coconut Water"
+    ],
+    "alcohol": false
+  }
+]

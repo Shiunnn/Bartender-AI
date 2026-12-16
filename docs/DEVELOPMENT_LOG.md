@@ -1,5 +1,20 @@
 # 開發紀錄
 
+## 2026-12-16 Phase 2 回應驗證
+
+原先 Plan.model_validate_json 在 JSON 結尾即失敗，尚未進入材料正規化。單一 invalid_recipe 掩蓋了失敗位置。v2 改用單一巢狀範例。解析器只對語法錯誤且兩段完全相同的特定重複結構取完整副本，記錄警告，不補材料或改用量。拒絕重複鍵，重新執行嚴格 Schema 與原配方規則。錯誤僅顯示欄位或位置及受限原因。
+
+
+## 2026-12-16 Phase 2
+
+使用者授權範圍止於推薦 API。沿用 IAIService.chat、現有環境及依賴。選擇可用 ml 表示的經典酒譜，避開任意換算少許、滴數。模型只回經典 ID 與一款可選的新配方，以限制用量並避免自由文字步驟偷偷加入材料。沙箱拒絕寫入 .git/index.lock，需外部提交。
+
+
+## 2026-12-16 Phase 1
+
+依使用者決定選 Furen-std。保留原始比較，更新 phase1_verification.json。沙箱無法啟動 WindowsApps 的 Python 3.11，測試需使用一般 PowerShell。
+
+
 ## 2026-12-13 Phase 0
 
 - 使用者提供完整規格，授權本機初始化並限制停止於 Phase 0。
@@ -58,3 +73,27 @@ Phase 0 功能範圍的正式驗收維持 Passed / Completed；本次追加的�
 已依授權執行 `git commit -m "chore: complete Phase 0 project initialization"`，同樣因 `.git/index.lock` Permission denied 而退出 128。`git rev-parse --verify HEAD` 退出 128（Needed a single revision），沒有第一個 Commit，也沒有 Commit Hash。目前分支 phase-0，工作樹仍有未追蹤的既有專案檔案，暫存區為空。
 
 阻礙是本工作階段 .git 寫入限制；沒有調整全域 Git 身分／設定、Windows 安全設定、分支或 metadata 位置。現有執行授權不提供可用的 Sandbox 提權途徑。待在可寫入 .git 的正常環境完成暫存、實際差異安全審查與相同 Commit；不得僅依候選審閱直接宣稱已提交。未建立遠端或上傳 GitHub。Phase 1 未開始。
+
+## 2026-12-13 Phase 1 後端基礎與受阻交接
+
+已確認 Phase 0 第一個 Commit ba30df0 存在，未把 Phase 1 混入初始化版本；未切換分支或改寫 Git 歷史。本次使用者明確授權 Phase 1，並要求遇限制先完成可進行工作。
+
+API_RESEARCH.md 原本不存在，依先前實讀官方教材及本次提供規格補建。採 httpx 直接組官方 URL，無 OpenAI SDK 相容假設；GET models 僅遇 405 才 POST，其他錯誤停止。沒有實際帳號模型清單，因此不選型、不以 Furen 替代 GPT。真實 probe 分 models／chat／json，後兩步受本機真實證據閘門限制；JSON 只做 Prompt 約束及 Pydantic 驗證。
+
+先寫離線測試再寫程式，但 .venv pytest 啟動受 Sandbox 限制，退出碼 101，未完成可執行的 RED／GREEN 循環，不宣稱 TDD 完成。未再次測全域 Python、Launcher、ACL 或修改安全設定；未嘗試在其他環境執行 Python 繞過限制。套件與真實 API 測試待使用者一般 PowerShell 執行。
+
+開發輔助：讀取 Natural Content、Humanizer、Find Skills、Superpowers 的適用原文及測試／驗證原則，查閱官方 httpx 與 FastAPI 測試文件。未搜尋安裝新 Skills、未派子代理；本次以使用者明確範圍和人工協作規則優先。Prompt 來源為本對話 Phase 1 指示；AI 產出為程式、測試、操作工具與文件。模型生成實驗尚無，未虛構使用者理解或截圖。
+
+已讀取本機 .env 的內容僅用於不輸出值的安全比對；檔案受 ignore 保護，未改寫、未列印金鑰。沒有執行真實模型呼叫；沒有建立 Phase 1 Commit 或 push，驗收仍待執行。提醒使用者保存真實操作介面截圖並檢查敏感資訊。
+
+## 2026-12-13 Phase 1 改採 iAI 通用 LLM 與三模型實驗
+
+使用者正式授權取消 OpenAI GPT 限定。同步現行規格與工具，保留舊紀錄作歷史；不將 Furen 描述為 GPT，不推測底層架構、精確參數量或訓練資料。保留 API、httpx、FastAPI、Pydantic、原生前端、ComfyUI／SDXL，未新增依賴。
+
+已接獲外部 PowerShell 的成功結果：requirements 安裝、pip check 無破損相依、原測試 38 passed／1 warning／1.20 秒、GET models HTTP 200／12 個／0.838 秒。Codex 另只讀既有 outputs/phase1/models_latest.json 核對上述模型查詢欄位，未再次執行。warning 原文尚無，不能推測原因。
+
+本次實際讀取 Natural Content、Humanizer、Find Skills 與 Superpowers 適用驗證原則，採用忠實文件與來源區分；未安裝 Skills、未派子代理。官方模型頁透過瀏覽器查閱，三者用途寫入 API_RESEARCH.md，宣傳不當作性能實證。
+
+新增比較工具以相同固定輸入各請求 Furen-max／Furen-large／Furen-std 一次；先寫離線驗證測試，再寫實驗工具。已知 Sandbox 不允許啟動 .venv，故本次未跑 RED／GREEN、不宣稱新測試通過。HTTP 錯誤即停止，schema 失敗則保存文字後測下一候選；截斷原文可被實驗保存但不通過。所有輸出在 Git 忽略的 outputs/phase1 新資料夾，無實驗結果時不填分數或排名。
+
+AI 輔助內容為工具、測試、規格同步及人工操作文件；原始任務來源為本對話。實際生成、Usage、耗時及人工酒譜／中文品質評估待使用者外部操作，未代寫模型結果或使用者理解，未捏造截圖。沒有進入 Phase 2，沒有 Commit 或 push。

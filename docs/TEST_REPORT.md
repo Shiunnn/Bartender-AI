@@ -1,5 +1,74 @@
 # 初始化驗證報告
 
+## 2026-12-16 Phase 2 回應驗證
+
+使用者一般 PowerShell 執行 pytest，67 passed，1 warning，0.48 秒，無跳過，含舊回應重播與拒絕測試。既有 Starlette / AnyIO 棄用警告。其後一次真實請求 PHASE 2 REAL PASS，兩款皆 100%。Codex 已核對新舊檔案雜湊及內容。
+
+
+## 2026-12-16 Phase 2 回應驗證
+
+v2 外部實測檔 outputs/phase2/20261216T084811027859Z/real.json，SHA-256 ccd628931da3e00f2deee2ed97ff09089a28cfe0e25b15e50b3a8bed75b72756。HTTP 200。原始 JSON 可直接解析，未觸發修復。白色佳人與一款創意特調，後者五項共 220 ml，全部在庫存內。
+
+
+## 2026-12-16 Phase 2 回應驗證
+
+使用者外部 pytest 65 passed，1 warning，0.46 秒。真實 iAI HTTP 200，invalid_recipe。outputs/phase2/20261216T083219597243Z/real.json SHA-256 d5a0299620fe382b82d12fc4ef0538587eb54653c3668e73757dbcf760c66677。PowerShell 核對 474 字元，13 個左大括號、12 個右大括號。索引 237 起重複外層欄位，兩段內容完全相同。擷取完整副本後解析出 5 項，合計 285 ml，含酒精材料 75 ml。這是靜態核對。新版 pytest 與真實測試另記。
+
+
+## Phase 2
+
+PowerShell 靜態核對 20 款酒譜的 ml 順序、用量與材料名稱，未發現差異。git diff --check 通過。沙箱無法啟動 .venv。tests/test_phase2.py 僅使用離線 Mock。scripts/check_phase2.py 使用一次真實模型請求，要求白色佳人與創意特調均符合庫存。兩項執行結果待回傳。
+
+
+## Phase 1 結案
+
+使用者於 Python 3.11.9 執行 pytest，54 passed，1 warning，1.27 秒。Starlette TestClient 引用已棄用的 anyio.abc.BlockingPortal。
+
+
+## Phase 1 外部證據複核
+
+2026-12-13 的本機 /health 回傳 HTTP 200，內容符合預期。三次獨立 Chat 各回傳 HTTP 200，JSON、Schema、材料限制均通過。Furen-max 18.434 秒，Furen-large 8.724 秒，Furen-std 3.303 秒。每款只測一次。
+
+Codex 閱讀三份原文後確認配比一致，步驟均可操作。max 較簡短，large 風味描述混用檸檬與萊姆，std 有分量與攪拌次數，但「自然上浮」不宜當作必要操作。採用使用者指定的 Furen-std。這是 AI 複核，未取得獨立人工評分。
+
+
+## 本次模型政策修改的驗證狀態
+
+證據來源明確區分：使用者一般 PowerShell 已完成原本版本的 requirements 安裝、pip check（No broken requirements found）、pytest（38 passed、1 warning、1.20 秒）、真實 GET models（HTTP 200、12 個模型、0.838 秒）。Codex 本次只讀取既有模型 JSON 核對；warning 內容未提供，原因不判定。
+
+這些是修改前的真實結果；不將 38 passed 套用到本次新增／修改測試。依已知 Sandbox 限制，本次沒有重試 Python、重裝套件或呼叫模型。修改後測試尚未執行，無新的通過數字；三模型生成、品質評估與實際 FastAPI Health Check 均待外部執行。
+
+新增／修正的離線測試涵蓋：Furen 與其他清單 ID 不受 GPT 字樣限制、未列 ID 仍拒絕、JSON fence 不悄悄移除、欄位型別／額外欄位、材料庫存合計超量、缺必要材料、三模型使用相同 Prompt 且一次請求、認證失敗即停止、JSON 驗證失敗仍比較其他模型、截斷原文保留但不通過。Mock 明確標示，不能當作真實生成。
+
+本次驗收方式：一般 PowerShell 執行 pytest -ra，通過才執行 compare_iai_models.py；回傳 comparison.json、comparison.md 與 warning 原文。執行中 /health 由 check_phase1_health.py 保存 HTTP 與精確回應比對，不呼叫學校 API。不得補造截圖、模型文字、Usage 或速度。
+
+## 本次模型選型變更前的紀錄（歷史，已由上方狀態取代）
+
+## Phase 1 測試狀態
+
+日期：2026-12-13（Asia/Taipei）。本次未取得任何 Phase 1 Python 執行成功證據。
+
+| 範圍 | 實際狀態 |
+| --- | --- |
+| .venv Python -m pytest | 程序啟動受阻，退出碼 101；未收集、未執行，通過／失敗數均不適用 |
+| 套件安裝與 pip check | 未執行，交由一般 PowerShell |
+| 離線單元測試 | 已編寫；HTTP Mock 明確標示，不能作為真實串接證據 |
+| 真實模型清單 | 未執行，帳號模型 ID 未知 |
+| 真實 GPT 一句話 | 未執行，模型尚未確認 |
+| 真實 JSON 能力 | 未執行；原生 JSON Mode／Structured Outputs 未驗證 |
+| PowerShell 工具語法 | 已用 PowerShell Parser 檢查，0 個語法錯誤；未執行工具流程 |
+| Git ignore | .env、.venv/Scripts/python.exe、outputs/phase1/probe.json 實際忽略 |
+| git diff --check | 退出碼 0（已追蹤變更）；新增檔另外檢查 UTF-8 與敏感內容 |
+| 基本敏感內容檢查 | 首輪 15 個變更／新增檔未發現真實本機金鑰或私鑰模式；不是專業掃描器保證 |
+
+離線測試涵蓋：設定優先序、缺少 key／model、目的地限制、Health Check、模型清單回應解析、405 唯一回退、401／403／404／429／5xx、不重試、網路／逾時、無效 JSON、過大回應、redirect、缺失／截斷文字、嚴格 JSON 欄位、GPT 家族初篩、缺少模型清單證據、金鑰遮蔽與遠端存取拒絕。沒有聲稱看見測試 RED／GREEN。
+
+外部完整驗收命令見 README 與 commands.txt。只回傳測試摘要與 probe 工具的脫敏 JSON，不傳 .env 或原始認證請求。實際套件清單、JUnit、模型／Prompt／生成結果保存 outputs/phase1（Git 忽略）。取得使用者實測後再更新統計，未捏造時間、速度、Token Usage、回應文字或截圖。
+
+Phase 0 73/73 為歷史初始化驗收；其工具包含不得存在 app/main.py 的 Phase 0 條件，Phase 1 不再用它作通過門檻，保留原工具及證據不改。Phase 1 尚未通過，不 commit。
+
+## 先前階段紀錄（歷史）
+
 ## Phase 0 正式結案：Passed / Completed
 
 2026-12-13（Asia/Taipei）接獲使用者提供的正式驗收結果。使用者在 `C:\Users\User\Desktop\Bartender AI` 的一般 Windows PowerShell，使用專案 Python 3.11.9 虛擬環境執行：
@@ -137,3 +206,8 @@ Phase 0 功能範圍的正式驗收維持 Passed / Completed；本次追加的�
 已依授權執行 `git commit -m "chore: complete Phase 0 project initialization"`，同樣因 `.git/index.lock` Permission denied 而退出 128。`git rev-parse --verify HEAD` 退出 128（Needed a single revision），沒有第一個 Commit，也沒有 Commit Hash。目前分支 phase-0，工作樹仍有未追蹤的既有專案檔案，暫存區為空。
 
 阻礙是本工作階段 .git 寫入限制；沒有調整全域 Git 身分／設定、Windows 安全設定、分支或 metadata 位置。現有執行授權不提供可用的 Sandbox 提權途徑。待在可寫入 .git 的正常環境完成暫存、實際差異安全審查與相同 Commit；不得僅依候選審閱直接宣稱已提交。未建立遠端或上傳 GitHub。Phase 1 未開始。
+
+
+Phase 1 最終靜態複核：24 個變更／新增檔的 UTF-8 與禁止路徑／本機金鑰比對未發現問題，PowerShell Parser 仍為 0 錯誤。文件末尾空行經修正後重新執行 git diff --check；實際結果以本次工具輸出為準。這些不能替代 Python 語法、依賴、單元或整合執行測試。
+
+本次靜態複核：27 個候選變更／新增檔的 UTF-8、禁止路徑與本機金鑰比對未發現問題；.env 與比較輸出仍由 Git 忽略，git diff --check 為 0。沒有 Python 語法或執行測試成功證據；未重新執行已知受阻的指令。

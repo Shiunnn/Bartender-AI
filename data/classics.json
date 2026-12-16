@@ -1,0 +1,598 @@
+[
+  {
+    "id": "negroni",
+    "name": "內格羅尼",
+    "english": "Negroni",
+    "flavor": "苦甜草本",
+    "visual": "紅褐",
+    "parts": [
+      {
+        "name": "琴酒",
+        "ml": 30
+      },
+      {
+        "name": "金巴利",
+        "ml": 30
+      },
+      {
+        "name": "甜紅香艾酒",
+        "ml": 30
+      }
+    ],
+    "method": "直調",
+    "glass": "古典杯",
+    "garnish": "半片柳橙",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/negroni/",
+      "accessed": "2026-12-16",
+      "original": "30 ml Gin 30 ml Bitter Campari 30 ml Sweet Red Vermouth"
+    }
+  },
+  {
+    "id": "dry-martini",
+    "name": "乾馬丁尼",
+    "english": "Dry Martini",
+    "flavor": "辛香乾爽",
+    "visual": "透明",
+    "parts": [
+      {
+        "name": "琴酒",
+        "ml": 60
+      },
+      {
+        "name": "乾香艾酒",
+        "ml": 10
+      }
+    ],
+    "method": "攪拌",
+    "glass": "馬丁尼杯",
+    "garnish": "檸檬皮油或綠橄欖",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/dry-martini/",
+      "accessed": "2026-12-16",
+      "original": "60 ml Gin 10 ml Dry Vermouth"
+    }
+  },
+  {
+    "id": "sidecar",
+    "name": "側車",
+    "english": "Sidecar",
+    "flavor": "柑橘酸甜",
+    "visual": "琥珀",
+    "parts": [
+      {
+        "name": "干邑",
+        "ml": 50
+      },
+      {
+        "name": "橙皮酒",
+        "ml": 20
+      },
+      {
+        "name": "檸檬汁",
+        "ml": 20
+      }
+    ],
+    "method": "搖盪",
+    "glass": "雞尾酒杯",
+    "garnish": "無",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/sidecar/",
+      "accessed": "2026-12-16",
+      "original": "50 ml Cognac 20 ml Triple Sec 20 ml Fresh Lemon Juice"
+    }
+  },
+  {
+    "id": "white-lady",
+    "name": "白色佳人",
+    "english": "White Lady",
+    "flavor": "清爽酸甜",
+    "visual": "霧白",
+    "parts": [
+      {
+        "name": "琴酒",
+        "ml": 40
+      },
+      {
+        "name": "橙皮酒",
+        "ml": 30
+      },
+      {
+        "name": "檸檬汁",
+        "ml": 20
+      }
+    ],
+    "method": "搖盪",
+    "glass": "雞尾酒杯",
+    "garnish": "無",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/white-lady/",
+      "accessed": "2026-12-16",
+      "original": "40 ml Gin 30 ml Triple Sec 20 ml Fresh Lemon Juice"
+    }
+  },
+  {
+    "id": "margarita",
+    "name": "瑪格麗特",
+    "english": "Margarita",
+    "flavor": "酸爽柑橘",
+    "visual": "淡黃",
+    "parts": [
+      {
+        "name": "純龍舌蘭酒",
+        "ml": 50
+      },
+      {
+        "name": "橙皮酒",
+        "ml": 20
+      },
+      {
+        "name": "萊姆汁",
+        "ml": 15
+      }
+    ],
+    "method": "搖盪",
+    "glass": "雞尾酒杯",
+    "garnish": "半圈鹽口",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/margarita/",
+      "accessed": "2026-12-16",
+      "original": "50 ml Tequila 100% Agave 20 ml Triple Sec 15 ml Freshly Squeezed Lime Juice"
+    }
+  },
+  {
+    "id": "cosmopolitan",
+    "name": "柯夢波丹",
+    "english": "Cosmopolitan",
+    "flavor": "果香酸甜",
+    "visual": "粉紅",
+    "parts": [
+      {
+        "name": "檸檬伏特加",
+        "ml": 40
+      },
+      {
+        "name": "君度橙酒",
+        "ml": 15
+      },
+      {
+        "name": "萊姆汁",
+        "ml": 15
+      },
+      {
+        "name": "蔓越莓汁",
+        "ml": 30
+      }
+    ],
+    "method": "搖盪",
+    "glass": "大雞尾酒杯",
+    "garnish": "檸檬皮捲",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/cosmopolitan/",
+      "accessed": "2026-12-16",
+      "original": "40 ml Vodka Citron 15 ml Cointreau 15 ml Fresh Lime Juice 30 ml Cranberry Juice"
+    }
+  },
+  {
+    "id": "rusty-nail",
+    "name": "鏽釘",
+    "english": "Rusty Nail",
+    "flavor": "蜂蜜辛香",
+    "visual": "琥珀",
+    "parts": [
+      {
+        "name": "蘇格蘭威士忌",
+        "ml": 45
+      },
+      {
+        "name": "杜林標",
+        "ml": 25
+      }
+    ],
+    "method": "直調",
+    "glass": "古典杯",
+    "garnish": "檸檬皮",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/rusty-nail/",
+      "accessed": "2026-12-16",
+      "original": "45 ml Scotch Whisky 25 ml Drambuie"
+    }
+  },
+  {
+    "id": "black-russian",
+    "name": "黑色俄羅斯",
+    "english": "Black Russian",
+    "flavor": "咖啡甘甜",
+    "visual": "深棕",
+    "parts": [
+      {
+        "name": "伏特加",
+        "ml": 50
+      },
+      {
+        "name": "咖啡利口酒",
+        "ml": 20
+      }
+    ],
+    "method": "直調",
+    "glass": "古典杯",
+    "garnish": "無",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/black-russian/",
+      "accessed": "2026-12-16",
+      "original": "50 ml Vodka 20 ml Coffee Liqueur"
+    }
+  },
+  {
+    "id": "stinger",
+    "name": "毒刺",
+    "english": "Stinger",
+    "flavor": "薄荷清涼",
+    "visual": "金棕",
+    "parts": [
+      {
+        "name": "干邑",
+        "ml": 50
+      },
+      {
+        "name": "白薄荷酒",
+        "ml": 20
+      }
+    ],
+    "method": "攪拌",
+    "glass": "馬丁尼杯",
+    "garnish": "薄荷葉",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/stinger/",
+      "accessed": "2026-12-16",
+      "original": "50 ml Cognac 20 ml White Crème de Menthe"
+    }
+  },
+  {
+    "id": "between-the-sheets",
+    "name": "床笫之間",
+    "english": "Between the Sheets",
+    "flavor": "柑橘酒香",
+    "visual": "淡金",
+    "parts": [
+      {
+        "name": "白蘭姆酒",
+        "ml": 30
+      },
+      {
+        "name": "干邑",
+        "ml": 30
+      },
+      {
+        "name": "橙皮酒",
+        "ml": 30
+      },
+      {
+        "name": "檸檬汁",
+        "ml": 20
+      }
+    ],
+    "method": "搖盪",
+    "glass": "雞尾酒杯",
+    "garnish": "無",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/between-the-sheets/",
+      "accessed": "2026-12-16",
+      "original": "30 ml White Rum 30 ml Cognac 30 ml Triple Sec 20 ml Fresh Lemon Juice"
+    }
+  },
+  {
+    "id": "last-word",
+    "name": "最後一句話",
+    "english": "Last Word",
+    "flavor": "草本酸甜",
+    "visual": "淡綠",
+    "parts": [
+      {
+        "name": "琴酒",
+        "ml": 22.5
+      },
+      {
+        "name": "綠查特酒",
+        "ml": 22.5
+      },
+      {
+        "name": "露薩朵櫻桃酒",
+        "ml": 22.5
+      },
+      {
+        "name": "萊姆汁",
+        "ml": 22.5
+      }
+    ],
+    "method": "搖盪",
+    "glass": "雞尾酒杯",
+    "garnish": "無",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/last-word/",
+      "accessed": "2026-12-16",
+      "original": "22.5 ml Gin 22.5 ml Green Chartreuse 22.5 ml Maraschino Luxardo 22.5 ml Fresh Lime Juice"
+    }
+  },
+  {
+    "id": "paper-plane",
+    "name": "紙飛機",
+    "english": "Paper Plane",
+    "flavor": "苦甜微酸",
+    "visual": "橙紅",
+    "parts": [
+      {
+        "name": "波本威士忌",
+        "ml": 30
+      },
+      {
+        "name": "諾尼諾苦酒",
+        "ml": 30
+      },
+      {
+        "name": "艾普羅",
+        "ml": 30
+      },
+      {
+        "name": "檸檬汁",
+        "ml": 30
+      }
+    ],
+    "method": "搖盪",
+    "glass": "雞尾酒杯",
+    "garnish": "無",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/paper-plane/",
+      "accessed": "2026-12-16",
+      "original": "30 ml Bourbon Whiskey 30 ml Amaro Nonino 30 ml Aperol 30 ml Fresh Lemon Juice"
+    }
+  },
+  {
+    "id": "naked-and-famous",
+    "name": "赤裸與成名",
+    "english": "Naked and Famous",
+    "flavor": "煙燻酸甜",
+    "visual": "橘黃",
+    "parts": [
+      {
+        "name": "梅斯卡爾酒",
+        "ml": 22.5
+      },
+      {
+        "name": "黃查特酒",
+        "ml": 22.5
+      },
+      {
+        "name": "艾普羅",
+        "ml": 22.5
+      },
+      {
+        "name": "萊姆汁",
+        "ml": 22.5
+      }
+    ],
+    "method": "搖盪",
+    "glass": "雞尾酒杯",
+    "garnish": "無",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/naked-and-famous/",
+      "accessed": "2026-12-16",
+      "original": "22.5 ml Mezcal 22.5 ml Yellow Chartreuse 22.5 ml Aperol 22.5 ml Fresh Lime Juice"
+    }
+  },
+  {
+    "id": "alexander",
+    "name": "亞歷山大",
+    "english": "Alexander",
+    "flavor": "奶香可可",
+    "visual": "淺棕",
+    "parts": [
+      {
+        "name": "干邑",
+        "ml": 30
+      },
+      {
+        "name": "棕可可酒",
+        "ml": 30
+      },
+      {
+        "name": "鮮奶油",
+        "ml": 30
+      }
+    ],
+    "method": "搖盪",
+    "glass": "雞尾酒杯",
+    "garnish": "肉豆蔻粉",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/alexander/",
+      "accessed": "2026-12-16",
+      "original": "30 ml Cognac 30 ml Crème de Cacao (Brown) 30 ml Fresh Cream"
+    }
+  },
+  {
+    "id": "grasshopper",
+    "name": "綠色蚱蜢",
+    "english": "Grasshopper",
+    "flavor": "薄荷奶香",
+    "visual": "淡綠",
+    "parts": [
+      {
+        "name": "白可可酒",
+        "ml": 20
+      },
+      {
+        "name": "綠薄荷酒",
+        "ml": 20
+      },
+      {
+        "name": "鮮奶油",
+        "ml": 20
+      }
+    ],
+    "method": "搖盪",
+    "glass": "雞尾酒杯",
+    "garnish": "薄荷葉",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/grasshopper/",
+      "accessed": "2026-12-16",
+      "original": "20 ml Crème de Cacao (White) 20 ml Crème de Menthe (Green) 20 ml Fresh Cream"
+    }
+  },
+  {
+    "id": "french-martini",
+    "name": "法式馬丁尼",
+    "english": "French Martini",
+    "flavor": "莓果酸甜",
+    "visual": "桃紅",
+    "parts": [
+      {
+        "name": "伏特加",
+        "ml": 45
+      },
+      {
+        "name": "覆盆莓酒",
+        "ml": 15
+      },
+      {
+        "name": "鳳梨汁",
+        "ml": 15
+      }
+    ],
+    "method": "搖盪",
+    "glass": "雞尾酒杯",
+    "garnish": "檸檬皮油",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/french-martini/",
+      "accessed": "2026-12-16",
+      "original": "45 ml Vodka 15 ml Raspberry Liqueur 15 ml Fresh Pineapple Juice"
+    }
+  },
+  {
+    "id": "lemon-drop-martini",
+    "name": "檸檬滴馬丁尼",
+    "english": "Lemon Drop Martini",
+    "flavor": "清爽酸甜",
+    "visual": "淡黃",
+    "parts": [
+      {
+        "name": "伏特加",
+        "ml": 30
+      },
+      {
+        "name": "橙皮酒",
+        "ml": 20
+      },
+      {
+        "name": "檸檬汁",
+        "ml": 15
+      }
+    ],
+    "method": "搖盪",
+    "glass": "雞尾酒杯",
+    "garnish": "無",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/lemon-drop-martini/",
+      "accessed": "2026-12-16",
+      "original": "30 ml Vodka 20 ml Triple Sec 15 ml Fresh Squeezed Lemon Juice"
+    }
+  },
+  {
+    "id": "sea-breeze",
+    "name": "海風",
+    "english": "Sea Breeze",
+    "flavor": "清爽果酸",
+    "visual": "玫紅",
+    "parts": [
+      {
+        "name": "伏特加",
+        "ml": 40
+      },
+      {
+        "name": "蔓越莓汁",
+        "ml": 120
+      },
+      {
+        "name": "葡萄柚汁",
+        "ml": 30
+      }
+    ],
+    "method": "直調",
+    "glass": "高球杯",
+    "garnish": "柳橙皮與櫻桃",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/sea-breeze/",
+      "accessed": "2026-12-16",
+      "original": "40 ml Vodka 120 ml Cranberry Juice 30 ml Grapefruit Juice"
+    }
+  },
+  {
+    "id": "mimosa",
+    "name": "含羞草",
+    "english": "Mimosa",
+    "flavor": "清爽柑橘",
+    "visual": "橙黃",
+    "parts": [
+      {
+        "name": "柳橙汁",
+        "ml": 75
+      },
+      {
+        "name": "普羅賽克氣泡酒",
+        "ml": 75
+      }
+    ],
+    "method": "注入",
+    "glass": "笛形杯",
+    "garnish": "柳橙皮捲",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/mimosa/",
+      "accessed": "2026-12-16",
+      "original": "75 ml Freshly Squeezed  Orange Juice 75 ml Prosecco"
+    }
+  },
+  {
+    "id": "bellini",
+    "name": "貝里尼",
+    "english": "Bellini",
+    "flavor": "白桃香甜",
+    "visual": "粉橙",
+    "parts": [
+      {
+        "name": "普羅賽克氣泡酒",
+        "ml": 100
+      },
+      {
+        "name": "白桃泥",
+        "ml": 50
+      }
+    ],
+    "method": "輕攪",
+    "glass": "笛形杯",
+    "garnish": "無",
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/bellini/",
+      "accessed": "2026-12-16",
+      "original": "100 ml Prosecco 50 ml White Peach Puree"
+    }
+  }
+]

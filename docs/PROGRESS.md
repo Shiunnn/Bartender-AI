@@ -1,5 +1,46 @@
 # 專案進度
 
+## 2026-12-16 Phase 2 回應驗證
+
+Phase 2 驗收通過。使用者執行 67 項測試全過，真實 iAI 測試通過。Git 需於一般 PowerShell 提交。Phase 3 未開始。下方為歷史紀錄。
+
+
+## Phase 2 推薦 API
+
+已寫入 20 款 IBA 經典酒譜、44 種材料、推薦 API、測試及驗證工具。Phase 2 尚待一般 PowerShell 回報 pytest 與真實測試結果，未提交。Phase 3 未開始。
+
+
+## 2026-12-16
+
+Phase 1 驗收通過，使用者授權 Phase 2。Git index.lock 寫入遭拒，尚未提交。以下為歷史紀錄。
+
+
+## Phase 1 接續：模型政策已變更，比較實驗待外部執行
+
+文字採學校現有通用 LLM，不限定 OpenAI GPT，核心架構不變。Phase 0 維持通過，Phase 1 持續進行，Phase 2 未開始。
+
+使用者外部實測已完成：requirements 安裝成功、pip check 無破損相依、舊版 pytest 38 passed／1 warning／1.20 秒、真實 GET models HTTP 200／12 個模型／0.838 秒。Codex 已讀本機模型證據核對，沒有自行重跑 API。
+
+已移除 GPT 名稱過濾與錯誤訊息，單模型工具仍需 ID 在真實清單中。新增三個 Furen 模型固定案例比較、嚴格 JSON／材料界限評估、原文保存、人工品質欄位及本機 Health Check 工具。安全與錯誤處理保留，未新增依賴。
+
+尚待：修改後單元測試、warning 原文、三模型真實生成與人工評估、最終模型選擇、執行中的 FastAPI /health、Phase 1 最終安全審查與 Commit。Codex 不再重試受阻 Python，不要求重裝或重查 models。完整外部命令見 README。
+
+## 本次模型選型變更前的紀錄（歷史，已由上方狀態取代）
+
+## Phase 1：已授權，實作已寫入，驗收待執行
+
+Phase 0 Passed / Completed，第一個本機 Commit 已存在：ba30df0 chore: complete Phase 0 project initialization。使用者於本次對話正式啟動 Phase 1，取代下方歷史紀錄的未授權狀態；Phase 2 未開始。
+
+已寫入環境載入、FastAPI /health 與僅供本機的 /api/models、httpx iAI Service、Pydantic Schema、錯誤映射、離線 HTTP Mock 單元測試、分步真實 API 驗證及 PowerShell 操作工具。沒有完整酒譜邏輯、前端或圖像生成。
+
+實際執行 .venv Python -m pytest 時無法建立基礎 WindowsApps Python 程序，退出碼 101；測試未收集、未執行，不能標示通過。未安裝套件、未取得真實帳號模型清單、未選定 GPT、未呼叫真實對話或 JSON 測試。不得以先前 Phase 0 的 73/73 或程式中單元測試的假回應替代 Phase 1 實證。
+
+下一步依 README 在一般 PowerShell 安裝 requirements、pip check、執行 pytest 與 --step models；先回傳安全摘要，取得 GPT ID 後再各執行一次 chat／json。若無 GPT，停止並交由使用者決定。真實操作截圖由使用者保留，勿含 API Key。
+
+Phase 1 未通過驗收，尚未建立對應 Commit；待真實與離線測試均通過後，才檢查暫存差異與建立本機 Commit，不 push。Playwright、GPU 模型推論仍 Deferred。
+
+## 先前階段紀錄（歷史）
+
 ## Phase 0 正式結案：Passed / Completed
 
 2026-12-13（Asia/Taipei）接獲使用者提供的正式驗收結果。使用者在 `C:\Users\User\Desktop\Bartender AI` 的一般 Windows PowerShell，使用專案 Python 3.11.9 虛擬環境執行：

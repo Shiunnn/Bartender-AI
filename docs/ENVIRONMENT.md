@@ -1,5 +1,27 @@
 # 環境檢查
 
+## 外部驗證更新與本次操作限制
+
+使用者一般 PowerShell 已成功安裝 requirements.txt，pip check 為 No broken requirements found，原本測試為 38 passed、1 warning、1.20 秒。沒有收到 pip list，故不捏造實際安裝版本或遞移依賴；既有 requirements 不變，本次不新增套件、不重裝。
+
+Python 3.11.9／現存 .venv 不變。Codex Sandbox 的 Python 啟動限制已知，本次不再嘗試。執行測試只需一般 PowerShell 使用 .\.venv\Scripts\python.exe，不改全域 Python／PATH／安全設定。
+
+LLM_MODEL／IAI_MODEL_ID 可設定實際授權的 iAI 文字模型；不限定 GPT，不自動改寫使用者 .env。候選 Furen-max／Furen-large／Furen-std 依官方用途與實際清單選入實驗，最終 ID 待品質及延遲評估。可選的 LLM_TIMEOUT_SECONDS 同一終端套用三者（1–120 秒），不代表官方效能承諾。
+
+## 本次模型選型變更前的紀錄（歷史，已由上方狀態取代）
+
+## Phase 1 正式環境與安裝狀態
+
+Python 3.11.9／專案 .venv／pip 24.0 沿用使用者外部 PowerShell 的既有實測，不重新診斷。正式命令 .\.venv\Scripts\python.exe；套件使用同一直譯器 -m pip。ComfyUI 後續獨立環境不受此後端限制。
+
+本次 .venv 啟動 pytest 失敗，退出碼 101；已知工作階段限制未解除，不代表 Python 安裝損壞。不改用系統 3.9、不重建 .venv、不改全域設定。
+
+requirements.txt 選定：fastapi 0.115.12、uvicorn 0.34.2、pydantic 2.11.5、python-dotenv 1.1.0、httpx 0.28.1、pytest 8.3.5。這些是待安裝及驗證的版本，不宣稱最新版、已安裝、已通過相依或安全掃描。外部執行 pip install 後需 pip check 及 pip list 回傳實際解析版本；遞移依賴尚未鎖版。
+
+不安裝 openai（SDK 相容性未驗證）、pydantic-settings（以 dotenv + Pydantic 即可滿足本階段）、ComfyUI／PyTorch／SDXL／Playwright。設定來源優先序為程序環境 > 專案 .env，同來源 LLM_* > IAI_*；不輸出設定物件中的金鑰。
+
+## 先前階段紀錄（歷史）
+
 ## Phase 0 正式結案：Passed / Completed
 
 2026-12-13（Asia/Taipei）接獲使用者提供的正式驗收結果。使用者在 `C:\Users\User\Desktop\Bartender AI` 的一般 Windows PowerShell，使用專案 Python 3.11.9 虛擬環境執行：
@@ -96,5 +118,3 @@ Python 預設版本實測為 3.9.7。`py -0p` 列出 3.11，但 `py -3.11 --vers
 本次已重新讀取 Natural Content 主檔與 prose／web-content 參考、Humanizer 4.0.0、Find Skills，以及本機 Superpowers 7.1.0 的適用規範。只採文件編修、既定任務追蹤與證據先於結論；未安裝或更新 Skills、未線上搜尋、未派子代理。使用者本次明確範圍優先於通用工作樹、提交及交接流程。
 
 Phase 0 尚未正式通過。需讓正式工作區 `.git` 可由正常授權寫入，並提供可實際啟動的 Python 3.11 執行環境，才能重試 Git、虛擬環境及 pip 驗證。未進入 Phase 1；未呼叫學校 API、未安裝模型或 Playwright、未上傳 GitHub。
-
-
