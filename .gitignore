@@ -44,3 +44,8 @@ docs/evidence_private/
 .DS_Store
 Thumbs.db
 .superpowers/
+/.comfy/
+
+# Private course evidence, including real model responses
+/final_report/
+/final_report.zip

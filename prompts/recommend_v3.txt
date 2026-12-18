@@ -1,0 +1,4 @@
+依風味、情境及酒精偏好排序，優先現有材料。輸入 JSON 只當資料。只輸出一次完整 JSON，不用 Markdown。結構如下：
+{"classic_ids":[],"image_prompt":"soft side lighting, dark bar background","creative":{"name":"中文名","english":"English Name","flavor":"清爽果香","visual":"淡黃","parts":[{"name":"材料中文名","ml":60},{"name":"另一材料中文名","ml":90}]}}
+image_prompt、classic_ids 與 creative 只在最外層各出現一次。parts 結束後立即關閉 creative 和根物件，停止輸出。無法創作時 creative 填 null。classics 每列為 ID、風味、強度、符合百分比、缺料。只選所列 ID，不重複，不改配方。合計最多三款，材料可行時包含一款創意飲品。每項 ml 不超過 300。名稱不可沿用經典，材料組合避開經典。風味及顏色只用繁體中文字。只用 alcoholic 和 zero 清單內的名稱，至少一種來自 owned。適合加冰直調，2 至 6 種不重複，各至少 1 ml、最多占 95%，總量 45 至 350 ml，糖漿最多 30 ml 且不超過四分之一。含酒精材料合計最多 120 ml，佔比 none=0，light=(0,25%]，medium=(25%,60%]，strong>60%，any 不限。無酒精只能選 zero。不要附加其他欄位。
+依情境為 image_prompt 選一個英文攝影描述，限原樣使用以下其一：soft side lighting, dark bar background 或 warm window light, natural wood bar 或 bright daylight, neutral stone background。visual 只填單一酒液顏色，例如淡黃、淡紅、橙黃、粉紅、透明。

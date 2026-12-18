@@ -4,9 +4,12 @@
       "琴酒",
       "Gin",
       "杜松子酒",
-      "金酒"
+      "金酒",
+      "Beefeater",
+      "Tanqueray"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 40
   },
   {
     "aliases": [
@@ -15,7 +18,8 @@
       "Bitter Campari",
       "金巴利苦酒"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 25
   },
   {
     "aliases": [
@@ -25,7 +29,8 @@
       "sweet vermouth",
       "甜香艾酒"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 16
   },
   {
     "aliases": [
@@ -33,7 +38,8 @@
       "Dry Vermouth",
       "乾苦艾酒"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 18
   },
   {
     "aliases": [
@@ -41,7 +47,8 @@
       "Cognac",
       "干邑白蘭地"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 40
   },
   {
     "aliases": [
@@ -50,7 +57,8 @@
       "三秒酒",
       "triple-sec"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 30
   },
   {
     "aliases": [
@@ -68,7 +76,8 @@
       "100% agave tequila",
       "100%龍舌蘭酒"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 40
   },
   {
     "aliases": [
@@ -86,7 +95,8 @@
       "Vodka Citron",
       "Citron vodka"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 40
   },
   {
     "aliases": [
@@ -94,7 +104,8 @@
       "Cointreau",
       "君度"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 40
   },
   {
     "aliases": [
@@ -110,7 +121,8 @@
       "Scotch Whisky",
       "scotch"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 40
   },
   {
     "aliases": [
@@ -118,15 +130,19 @@
       "Drambuie",
       "杜林標蜂蜜酒"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 40
   },
   {
     "aliases": [
       "伏特加",
       "Vodka",
-      "俄得克"
+      "俄得克",
+      "Smirnoff",
+      "Absolut Vodka"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 40
   },
   {
     "aliases": [
@@ -134,7 +150,8 @@
       "Coffee Liqueur",
       "咖啡酒"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 20
   },
   {
     "aliases": [
@@ -142,16 +159,19 @@
       "White Crème de Menthe",
       "white creme de menthe"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 24
   },
   {
     "aliases": [
       "白蘭姆酒",
       "White Rum",
       "白朗姆酒",
-      "白蘭姆"
+      "白蘭姆",
+      "Bacardi Carta Blanca"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 40
   },
   {
     "aliases": [
@@ -159,7 +179,8 @@
       "Green Chartreuse",
       "綠夏翠絲"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 55
   },
   {
     "aliases": [
@@ -167,7 +188,8 @@
       "Maraschino Luxardo",
       "luxardo maraschino"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 32
   },
   {
     "aliases": [
@@ -176,14 +198,16 @@
       "bourbon",
       "波本"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 40
   },
   {
     "aliases": [
       "諾尼諾苦酒",
       "Amaro Nonino"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 35
   },
   {
     "aliases": [
@@ -191,7 +215,8 @@
       "Aperol",
       "阿佩羅"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 11
   },
   {
     "aliases": [
@@ -199,7 +224,8 @@
       "Mezcal",
       "梅茲卡爾"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 40
   },
   {
     "aliases": [
@@ -207,7 +233,8 @@
       "Yellow Chartreuse",
       "黃夏翠絲"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 43
   },
   {
     "aliases": [
@@ -215,7 +242,8 @@
       "Brown Crème de Cacao",
       "brown creme de cacao"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 24
   },
   {
     "aliases": [
@@ -231,7 +259,8 @@
       "White Crème de Cacao",
       "white creme de cacao"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 24
   },
   {
     "aliases": [
@@ -239,7 +268,8 @@
       "Green Crème de Menthe",
       "green creme de menthe"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 24
   },
   {
     "aliases": [
@@ -247,7 +277,8 @@
       "Raspberry Liqueur",
       "覆盆子利口酒"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 16
   },
   {
     "aliases": [
@@ -280,7 +311,8 @@
       "Prosecco",
       "普羅賽克"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 11
   },
   {
     "aliases": [
@@ -323,7 +355,8 @@
       "龍舌蘭酒",
       "Tequila"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 40
   },
   {
     "aliases": [
@@ -331,7 +364,8 @@
       "Rum",
       "朗姆酒"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 40
   },
   {
     "aliases": [
@@ -339,7 +373,8 @@
       "Whiskey",
       "Whisky"
     ],
-    "alcohol": true
+    "alcohol": true,
+    "abv": 40
   },
   {
     "aliases": [
@@ -361,5 +396,77 @@
       "Coconut Water"
     ],
     "alcohol": false
+  },
+  {
+    "alcohol": true,
+    "aliases": [
+      "杏桃白蘭地",
+      "Apricot Brandy"
+    ],
+    "abv": 24
+  },
+  {
+    "alcohol": true,
+    "aliases": [
+      "卡爾瓦多斯",
+      "Calvados",
+      "法國蘋果白蘭地"
+    ],
+    "abv": 40
+  },
+  {
+    "alcohol": true,
+    "aliases": [
+      "麗葉白酒",
+      "Lillet Blanc"
+    ],
+    "abv": 17
+  },
+  {
+    "alcohol": true,
+    "aliases": [
+      "蜜桃利口酒",
+      "Peach Schnapps"
+    ],
+    "abv": 20
+  },
+  {
+    "alcohol": false,
+    "aliases": [
+      "可樂",
+      "Cola",
+      "Coca-Cola"
+    ]
+  },
+  {
+    "alcohol": false,
+    "aliases": [
+      "無酒精薑汁啤酒",
+      "Alcohol-free ginger beer",
+      "0.0% ginger beer"
+    ]
+  },
+  {
+    "alcohol": false,
+    "aliases": [
+      "薑汁汽水",
+      "Ginger Ale"
+    ]
+  },
+  {
+    "alcohol": false,
+    "aliases": [
+      "紅石榴糖漿",
+      "Grenadine",
+      "Grenadine Syrup"
+    ]
+  },
+  {
+    "alcohol": false,
+    "aliases": [
+      "檸檬水",
+      "Lemonade",
+      "甜檸檬水"
+    ]
   }
 ]

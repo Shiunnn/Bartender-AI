@@ -594,5 +594,353 @@
       "accessed": "2026-12-16",
       "original": "100 ml Prosecco 50 ml White Peach Puree"
     }
+  },
+  {
+    "id": "paradise",
+    "name": "樂園",
+    "english": "Paradise",
+    "flavor": "杏桃果香",
+    "visual": "橙黃",
+    "method": "搖盪",
+    "glass": "雞尾酒杯",
+    "garnish": "無",
+    "parts": [
+      {
+        "name": "琴酒",
+        "ml": 30
+      },
+      {
+        "name": "杏桃白蘭地",
+        "ml": 20
+      },
+      {
+        "name": "柳橙汁",
+        "ml": 15
+      }
+    ],
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/paradise/",
+      "accessed": "2026-12-18",
+      "original": "Gin 30 / Apricot Brandy 20 / Orange Juice 15 ml"
+    }
+  },
+  {
+    "id": "angel-face",
+    "name": "天使之顏",
+    "english": "Angel Face",
+    "flavor": "蘋果杏桃",
+    "visual": "淡金",
+    "method": "搖盪",
+    "glass": "雞尾酒杯",
+    "garnish": "無",
+    "parts": [
+      {
+        "name": "琴酒",
+        "ml": 30
+      },
+      {
+        "name": "杏桃白蘭地",
+        "ml": 30
+      },
+      {
+        "name": "卡爾瓦多斯",
+        "ml": 30
+      }
+    ],
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/angel-face/",
+      "accessed": "2026-12-18",
+      "original": "Gin, Apricot Brandy, Calvados 30 ml each"
+    }
+  },
+  {
+    "id": "boulevardier",
+    "name": "林蔭大道",
+    "english": "Boulevardier",
+    "flavor": "苦甜木質",
+    "visual": "紅褐",
+    "method": "攪拌",
+    "glass": "雞尾酒杯",
+    "garnish": "柳橙皮捲",
+    "parts": [
+      {
+        "name": "波本威士忌",
+        "ml": 45
+      },
+      {
+        "name": "金巴利",
+        "ml": 30
+      },
+      {
+        "name": "甜紅香艾酒",
+        "ml": 30
+      }
+    ],
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/boulevardier/",
+      "accessed": "2026-12-18",
+      "original": "Bourbon or rye 45 / Campari 30 / Sweet Red Vermouth 30 ml"
+    }
+  },
+  {
+    "id": "garibaldi",
+    "name": "加里波第",
+    "english": "Garibaldi",
+    "flavor": "柑橘微苦",
+    "visual": "橙紅",
+    "method": "直調",
+    "glass": "高球杯",
+    "garnish": "柳橙角",
+    "parts": [
+      {
+        "name": "金巴利",
+        "ml": 45
+      },
+      {
+        "name": "柳橙汁",
+        "ml": 120
+      }
+    ],
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/garibaldi/",
+      "accessed": "2026-12-18",
+      "original": "Campari 45 / Orange Juice 120 ml"
+    }
+  },
+  {
+    "id": "vesper",
+    "name": "薇絲朋",
+    "english": "Vesper",
+    "flavor": "清冽花香",
+    "visual": "淡金",
+    "method": "搖盪",
+    "glass": "雞尾酒杯",
+    "garnish": "檸檬皮",
+    "parts": [
+      {
+        "name": "琴酒",
+        "ml": 45
+      },
+      {
+        "name": "伏特加",
+        "ml": 15
+      },
+      {
+        "name": "麗葉白酒",
+        "ml": 7.5
+      }
+    ],
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/vesper/",
+      "accessed": "2026-12-18",
+      "original": "Gin 45 / Vodka 15 / Lillet Blanc 7.5 ml"
+    }
+  },
+  {
+    "id": "cuba-libre",
+    "name": "自由古巴",
+    "english": "Cuba Libre",
+    "flavor": "酸甜氣泡",
+    "visual": "深棕",
+    "method": "直調",
+    "glass": "高球杯",
+    "garnish": "萊姆角",
+    "parts": [
+      {
+        "name": "白蘭姆酒",
+        "ml": 50
+      },
+      {
+        "name": "可樂",
+        "ml": 120
+      },
+      {
+        "name": "萊姆汁",
+        "ml": 10
+      }
+    ],
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/cuba-libre/",
+      "accessed": "2026-12-18",
+      "original": "White Rum 50 / Cola 120 / Lime Juice 10 ml"
+    }
+  },
+  {
+    "id": "moscow-mule",
+    "name": "莫斯科騾子",
+    "english": "Moscow Mule",
+    "flavor": "薑香酸爽",
+    "visual": "淡金",
+    "method": "直調",
+    "glass": "古典杯",
+    "garnish": "萊姆片",
+    "parts": [
+      {
+        "name": "伏特加",
+        "ml": 45
+      },
+      {
+        "name": "無酒精薑汁啤酒",
+        "ml": 120
+      },
+      {
+        "name": "萊姆汁",
+        "ml": 10
+      }
+    ],
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/moscow-mule/",
+      "accessed": "2026-12-18",
+      "original": "Smirnoff Vodka 45 / Ginger Beer 120 / Lime 10 ml"
+    }
+  },
+  {
+    "id": "horses-neck",
+    "name": "馬頸",
+    "english": "Horse's Neck",
+    "flavor": "薑香氣泡",
+    "visual": "琥珀",
+    "method": "直調",
+    "glass": "高球杯",
+    "garnish": "檸檬皮捲",
+    "parts": [
+      {
+        "name": "干邑",
+        "ml": 40
+      },
+      {
+        "name": "薑汁汽水",
+        "ml": 120
+      }
+    ],
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/horses-neck/",
+      "accessed": "2026-12-18",
+      "original": "Cognac 40 / Ginger Ale 120 ml; bitters optional"
+    }
+  },
+  {
+    "id": "sex-on-the-beach",
+    "name": "海灘情人",
+    "english": "Sex on the Beach",
+    "flavor": "蜜桃果香",
+    "visual": "粉橙",
+    "method": "直調",
+    "glass": "高球杯",
+    "garnish": "半片柳橙",
+    "parts": [
+      {
+        "name": "伏特加",
+        "ml": 40
+      },
+      {
+        "name": "蜜桃利口酒",
+        "ml": 20
+      },
+      {
+        "name": "柳橙汁",
+        "ml": 40
+      },
+      {
+        "name": "蔓越莓汁",
+        "ml": 40
+      }
+    ],
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/sex-on-the-beach/",
+      "accessed": "2026-12-18",
+      "original": "Vodka 40 / Peach Schnapps 20 / Orange 40 / Cranberry 40 ml"
+    }
+  },
+  {
+    "id": "tequila-sunrise",
+    "name": "龍舌蘭日出",
+    "english": "Tequila Sunrise",
+    "flavor": "柑橘酸甜",
+    "visual": "橙紅",
+    "method": "直調",
+    "glass": "高球杯",
+    "garnish": "半片柳橙",
+    "parts": [
+      {
+        "name": "龍舌蘭酒",
+        "ml": 45
+      },
+      {
+        "name": "柳橙汁",
+        "ml": 90
+      },
+      {
+        "name": "紅石榴糖漿",
+        "ml": 15
+      }
+    ],
+    "source": {
+      "publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/tequila-sunrise/",
+      "accessed": "2026-12-18",
+      "original": "Tequila 45 / Orange 90 / Grenadine 15 ml"
+    }
+  },
+  {
+    "id": "apfelschorle",
+    "name": "蘋果氣泡飲",
+    "english": "Apfelschorle",
+    "flavor": "清爽果香",
+    "visual": "淡金",
+    "method": "直調",
+    "glass": "高球杯",
+    "garnish": "無",
+    "parts": [
+      {
+        "name": "蘋果汁",
+        "ml": 120
+      },
+      {
+        "name": "蘇打水",
+        "ml": 120
+      }
+    ],
+    "source": {
+      "publisher": "All Tastes German",
+      "url": "https://alltastesgerman.com/german-sparkling-apple-cider/",
+      "accessed": "2026-12-18",
+      "original": "Chilled apple juice and sparkling water 1:1"
+    }
+  },
+  {
+    "id": "arnold-palmer",
+    "name": "阿諾帕瑪",
+    "english": "Arnold Palmer",
+    "flavor": "檸檬茶香",
+    "visual": "琥珀",
+    "method": "直調",
+    "glass": "高球杯",
+    "garnish": "無",
+    "parts": [
+      {
+        "name": "無糖紅茶",
+        "ml": 120
+      },
+      {
+        "name": "檸檬水",
+        "ml": 120
+      }
+    ],
+    "source": {
+      "publisher": "Golf Compendium",
+      "url": "https://www.golfcompendium.com/2018/10/arnold-palmer-drink-recipes-variations.html",
+      "accessed": "2026-12-18",
+      "original": "Unsweetened iced tea and lemonade 1:1"
+    }
   }
 ]

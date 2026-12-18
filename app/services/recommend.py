@@ -24,6 +24,8 @@ class Preferences(Strict):
     strength: Literal["any", "none", "light", "medium", "strong"] = "any"
     non_alcoholic: bool = False
     allow_extra: bool = False
+    max_extra: int | None = Field(default=None, ge=1, le=3)
+    avoid: list[Label] = Field(default_factory=list, max_length=3)
 
     @model_validator(mode="after")
     def consistent(self):
@@ -47,7 +49,7 @@ class Blend(Strict):
 
 class Source(Strict):
     publisher: Label
-    url: str = Field(pattern=r"^https://iba-world\.com/iba-cocktail/[a-z-]+/$")
+    url: str = Field(pattern=r"^https://(iba-world\.com/iba-cocktail/[a-z-]+/|alltastesgerman\.com/german-sparkling-apple-cider/|www\.golfcompendium\.com/2018/10/arnold-palmer-drink-recipes-variations\.html)$")
     accessed: Label
     original: str = Field(min_length=1, max_length=400)
 
@@ -60,12 +62,20 @@ class Classic(Blend):
     garnish: Label
 
 
+PhotoPrompt = Literal["soft side lighting, dark bar background",
+                      "warm window light, natural wood bar",
+                      "bright daylight, neutral stone background"]
+
+
 class Plan(Strict):
+    reasons: list[Annotated[str, StringConstraints(min_length=1, max_length=100)]] | None = Field(default=None, max_length=3)
     classic_ids: list[Label] = Field(max_length=3)
     creative: Blend | None
+    image_prompt: PhotoPrompt | None = None
 
 
 class Result(Blend):
+    image_prompt: PhotoPrompt | None = None
     kind: Literal["經典酒譜", "AI 創意特調"]
     id: Label | None
     source: Source | None
@@ -120,17 +130,21 @@ def validate_parts(parts):
     for p in parts:
         if p.name not in ALCOHOL or p.ml < 1 or p.ml > total * .95:
             raise ValueError("amount_or_ratio")
-        if p.name == "糖漿" and p.ml > min(30, total * .25):
+        if p.name in ("糖漿", "紅石榴糖漿") and p.ml > min(30, total * .25):
             raise ValueError("syrup_limit")
     if sum(p.ml for p in parts if ALCOHOL[p.name]) > 120:
         raise ValueError("alcohol_volume")
 
 
+OTHER_SOURCES = {
+    "apfelschorle": "https://alltastesgerman.com/german-sparkling-apple-cider/",
+    "arnold-palmer": "https://www.golfcompendium.com/2018/10/arnold-palmer-drink-recipes-variations.html",
+}
 CLASSICS = {}
 for item in read("classics.json"):
     recipe = Classic.model_validate(item)
     validate_parts(recipe.parts)
-    if recipe.id in CLASSICS or not recipe.source.url.endswith("/" + recipe.id + "/"):
+    if recipe.id in CLASSICS or recipe.source.url != OTHER_SOURCES.get(recipe.id, f"https://iba-world.com/iba-cocktail/{recipe.id}/"):
         raise ValueError("經典酒譜識別碼錯誤")
     CLASSICS[recipe.id] = recipe
 
@@ -148,6 +162,8 @@ def render(recipe, owned, pref):
     names = [p.name for p in recipe.parts]
     have = [n for n in names if n in owned]
     lack = [n for n in names if n not in owned]
+    if pref.max_extra is not None and len(lack) > pref.max_extra:
+        raise ValueError("inventory")
     level = strength(recipe.parts)
     if not have or (lack and not pref.allow_extra):
         raise ValueError("inventory")
@@ -158,14 +174,22 @@ def render(recipe, owned, pref):
     method = recipe.method if classic else "直調"
     glass = recipe.glass if classic else "高球杯"
     garnish = recipe.garnish if classic and pref.allow_extra else "無"
+    steps = STEPS[method].copy()
+    if recipe_id := (recipe.id if classic else None):
+        if recipe_id == "tequila-sunrise":
+            steps = ["高球杯裝冰，倒入龍舌蘭酒與柳橙汁。", "緩緩倒入紅石榴糖漿，讓糖漿沉底，不要攪拌。"]
+        elif recipe_id == "apfelschorle":
+            steps = ["將冷藏的蘋果汁倒入杯中。", "沿杯壁加入冰涼的蘇打水，不加冰。"]
+    if garnish != "無":
+        steps.append(f"最後用{garnish}裝飾。")
     return Result(**recipe.model_dump(include=set(Blend.model_fields)),
                   id=recipe.id if classic else None, source=recipe.source if classic else None,
                   kind="經典酒譜" if classic else "AI 創意特調",
                   available=have, missing=lack, ready=not lack, strength=level,
                   match=round(100 * len(have) / len(names), 1),
                   reason=f"以{pref.occasion}情境與{pref.flavor}偏好篩選，風味為{recipe.flavor}，已有 {len(have)}/{len(names)} 種材料。",
-                  method=method, glass=glass, ice="不加冰" if method == "注入" else "方冰",
-                  garnish=garnish, steps=STEPS[method])
+                  method=method, glass=glass, ice="不加冰" if method == "注入" or recipe_id == "apfelschorle" else "方冰",
+                  garnish=garnish, steps=steps)
 
 
 def creative(blend, allowed):
@@ -181,7 +205,7 @@ def creative(blend, allowed):
             raise ValueError("classic_name")
         if {p.name for p in parts} == {p.name for p in c.parts}:
             raise ValueError("classic_parts")
-    fizz = {"蘇打水", "通寧水", "普羅賽克氣泡酒"}
+    fizz = {"蘇打水", "通寧水", "普羅賽克氣泡酒", "可樂", "薑汁汽水", "無酒精薑汁啤酒"}
     return blend.model_copy(update={"parts": sorted(parts, key=lambda p: p.name in fizz)})
 
 
@@ -208,6 +232,25 @@ def parse_plan(text):
     return Plan.model_validate(data)
 
 
+def local_matches(pref):
+    """Rank verified recipes without contacting iAI."""
+    zero = pref.non_alcoholic or pref.strength == "none"
+    owned = {n for s in pref.ingredients if (n := normalize(s)) and not (zero and ALCOHOL[n])}
+    flavors = [s for s in pref.flavor.split("、") if s and s != "不限"]
+    ranked = []
+    for recipe in CLASSICS.values():
+        try:
+            result = render(recipe, owned, pref)
+        except ValueError:
+            continue
+        hits = [s for s in flavors if s in result.flavor]
+        result.reason = f"本機比對已有 {len(result.available)}/{len(result.parts)} 種材料。"
+        if hits:
+            result.reason += "符合" + "、".join(hits) + "偏好。"
+        ranked.append(((recipe.id in pref.avoid, -result.match, -len(hits)), result))
+    return [r for _, r in sorted(ranked, key=lambda row: row[0])[:3]]
+
+
 async def recommend(pref, settings, record=None):
     zero = pref.non_alcoholic or pref.strength == "none"
     owned = {n for s in pref.ingredients if (n := normalize(s)) and not (zero and ALCOHOL[n])}
@@ -222,11 +265,15 @@ async def recommend(pref, settings, record=None):
             continue
     if not candidates and len(allowed) < 2:
         return []
+    if pref.avoid:
+        fresh = {k: v for k, v in candidates.items() if k not in pref.avoid}
+        if fresh:
+            candidates = fresh
     context = dict(pref.model_dump(exclude={"ingredients"}), owned=sorted(owned),
                    alcoholic=sorted(n for n in allowed if ALCOHOL[n]),
                    zero=sorted(n for n in allowed if not ALCOHOL[n]),
                    classics=[[k, d.flavor, d.strength, d.match, d.missing] for k, d in candidates.items()])
-    prompt = (ROOT / "prompts/recommend_v2.txt").read_text(encoding="utf-8") + json.dumps(
+    prompt = (ROOT / "prompts/recommend_v4.txt").read_text(encoding="utf-8") + json.dumps(
         context, ensure_ascii=False, separators=(",", ":"))
     if len(prompt) > 4000:
         raise ServiceError("prompt_limit", "輸入過長，請縮短偏好。", 422)
@@ -245,7 +292,12 @@ async def recommend(pref, settings, record=None):
         if plan.creative:
             stage = "creative.parts"
             result.append(render(creative(plan.creative, allowed), owned, pref))
-        return result
+        stage = "reasons"
+        if plan.reasons is not None and len(plan.reasons) != len(result):
+            raise ValueError("reason_count")
+        return [item.model_copy(update={"image_prompt": plan.image_prompt,
+                                        "reason": plan.reasons[i] if plan.reasons else item.reason})
+                for i, item in enumerate(result)]
     except (ValueError, KeyError, RecursionError) as exc:
         if isinstance(exc, ValidationError):
             error = exc.errors(include_input=False, include_context=False)[0]
@@ -258,5 +310,5 @@ async def recommend(pref, settings, record=None):
         elif isinstance(exc, KeyError):
             detail = "unknown_id"
         else:
-            detail = str(exc) if str(exc) in {"duplicate_key", "volume_or_duplicate", "amount_or_ratio", "syrup_limit", "alcohol_volume", "inventory", "non_alcoholic", "strength", "unknown_or_disallowed", "classic_name", "classic_parts", "count_or_duplicate"} else "constraint"
+            detail = str(exc) if str(exc) in {"duplicate_key", "volume_or_duplicate", "amount_or_ratio", "syrup_limit", "alcohol_volume", "inventory", "non_alcoholic", "strength", "unknown_or_disallowed", "classic_name", "classic_parts", "reason_count", "count_or_duplicate"} else "constraint"
         raise ServiceError("invalid_recipe", f"配方驗證失敗（{stage}: {detail}）。") from None

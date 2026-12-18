@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bartender AI · 調酒台</title>
+<link rel="stylesheet" href="/css/bar.css?v=1220">
+<script defer src="/js/bar.js?v=1220"></script>
+</head>
+<body>
+<header><div class="wrap">
+<a href="#bar" class="brand"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12h40L24 32 4 12ZM24 32v10m-9 0h18M10 18h28M12 3l13 17"/><circle cx="20" cy="13" r="4" fill="#cda574" stroke="none"/></svg>Bartender <i>AI</i></a>
+<nav><a href="#bar">調酒台</a><a href="#menu">經典酒單</a><a href="#records">紀錄</a></nav>
+<button aria-label="使用說明" id="how" class="link"><span>?</span> 使用說明</button>
+</div></header>
+<main id="workspace" class="wrap">
+<section id="bar">
+<div class="row title"><h1>調酒台</h1>
+<div class="chips" id="mode" role="group" aria-label="飲品類型"><button type="button" aria-pressed="true">不限酒精</button><button type="button" id="zero" aria-pressed="false">無酒精</button></div></div>
+<div class="row service"><label>推薦方式<select id="engine"><option value="local">本機酒譜比對</option><option value="ai" disabled>iAI 個人化推薦</option></select></label>
+<button class="link" id="examples">看 AI 生成範例</button></div>
+<p id="access" role="status"></p>
+<form id="mix" class="layout">
+<div class="pane">
+<div class="row"><h2>手邊的材料 <small id="count"></small></h2><button type="button" id="clear" class="link">清空材料</button></div>
+<div class="search">
+<input id="ingredient" role="combobox" aria-controls="options" aria-autocomplete="list" aria-expanded="false" maxlength="140" autocomplete="off" aria-label="搜尋材料" placeholder="搜尋中文或英文材料名稱">
+<button type="button" id="add" aria-label="加入材料">加入</button>
+<div id="options" role="listbox" aria-label="材料搜尋結果" hidden></div>
+</div>
+<p id="hint" role="status"></p>
+<div id="chosen" class="chips" aria-label="已選材料"></div>
+<div class="row"><h3>常用材料</h3><button type="button" class="link" id="more">所有材料</button></div>
+<div id="quick" class="chips"></div>
+<button class="link" type="button" id="demo">加入範例材料</button>
+<p id="excluded" role="status"></p>
+</div>
+<div class="pane">
+<h2>口味與場合</h2>
+<h3>風味 <small>可複選</small></h3>
+<div id="tastes" class="chips"></div>
+<div class="pair"><label>飲用情境<select id="occasion"><option>不限</option><option>下班小酌</option><option>朋友聚會</option><option>晚餐約會</option><option>週末早午餐</option><option>餐後慢飲</option></select></label>
+<label id="level">酒感<select id="strength"><option value="any">不限</option><option value="light">輕盈</option><option value="medium">適中</option><option value="strong">濃烈</option></select></label></div>
+<small id="estimate">酒感依酒類在配方中所占的分量粗估，無法代表實際酒精濃度。</small>
+<div class="policy"><label><input type="radio" name="policy" id="strict" checked>只用現有材料</label><label><input type="radio" name="policy" id="extra">可以補買材料</label></div>
+<label id="limit" hidden>最多補買<select id="maxExtra"><option value="1">1 種</option><option value="2">2 種</option><option value="3">3 種</option></select></label>
+<button class="primary" id="submit" disabled>推薦酒譜</button>
+<p id="notice" role="status"></p>
+</div>
+</form>
+</section>
+<section id="menu" hidden>
+<div class="row title"><h1>經典酒單</h1><input id="filter" type="search" placeholder="搜尋酒名、材料或風味" aria-label="搜尋經典酒譜"></div>
+<div class="filters">
+<select id="base" aria-label="篩選酒類"><option value="">所有酒類</option></select>
+<select id="flavor" aria-label="篩選風味"><option value="">所有風味</option></select>
+<select id="stock" aria-label="材料狀態"><option value="all">全部酒譜</option><option value="ready">材料齊全</option><option value="one">只差一種</option></select>
+<select id="sort" aria-label="酒單排序"><option value="match">符合度優先</option><option value="default">原始順序</option></select>
+</div>
+<p id="inventory"></p><div id="list"></div>
+</section>
+<section id="records" hidden><div class="row title"><h1>本機紀錄</h1><small>最近 80 筆推薦與成品圖</small><button class="link" id="purge" hidden>清空全部紀錄</button></div><div id="log"></div></section>
+<section id="results" hidden>
+<div class="row title"><button class="link" id="back">← 返回調酒台</button><div id="tabs" class="chips"></div></div>
+<div id="compare"></div><div id="detail"></div>
+</section>
+</main>
+<footer class="wrap">飲酒過量，有害健康。未滿十八歲禁止飲酒。</footer>
+<dialog id="dialog"><button id="close" aria-label="關閉">×</button><div id="contents"></div></dialog>
+</body></html>

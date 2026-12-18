@@ -73,7 +73,7 @@ def run(monkeypatch):
 
 
 def test_catalog():
-    assert len(CLASSICS) == 20
+    assert len(CLASSICS) == 32
     assert normalize("  ＧＩＮ ") == "琴酒"
     assert normalize("青檸汁") != normalize("檸檬汁")
     assert normalize("unknown") is None
@@ -124,3 +124,19 @@ def test_limits(run):
     run.answer["classic_ids"] = ["a", "b", "c", "d"]
     assert run(["gin", "tonic"]).status_code == 502
     assert len(run.calls) == 1
+
+
+def test_budget_and_reasons(run):
+    run.answer.update(classic_ids=["negroni"], reasons=["草本苦甜，適合慢飲。"])
+    assert run(["gin"], allow_extra=True, max_extra=1).status_code == 502
+    assert run(["gin"], allow_extra=True, max_extra=2).json()[0]["reason"] == "草本苦甜，適合慢飲。"
+    assert run(["gin"], allow_extra=True, max_extra=4).status_code == 422
+    run.answer["reasons"] = []
+    assert run(["gin"], allow_extra=True, max_extra=2).status_code == 502
+
+
+def test_zero_catalog(run):
+    run.answer["classic_ids"] = ["apfelschorle"]
+    item = run(["apple juice", "soda water"], non_alcoholic=True).json()[0]
+    assert item["strength"] == "none" and item["ice"] == "不加冰"
+    assert item["source"]["publisher"] == "All Tastes German"
